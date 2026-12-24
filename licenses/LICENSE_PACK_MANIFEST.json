@@ -1,0 +1,36 @@
+{
+  "schema": "audion.build_licenses.pack_manifest.v1",
+  "generated_utc": "2026-12-24T14:28:49Z",
+  "run_id": "20261224T142849Z_audion-print-tools_a17f4476",
+  "project_id": "audion-print-tools",
+  "project_name": "Audion Print Tools",
+  "scan_root": ".",
+  "output_dir": "licenses",
+  "files": [
+    {
+      "name": "THIRD_PARTY_NOTICES.txt",
+      "sha256": "74f470faed1e6d1ee39c0b80e59fb9ee6aa1daec1c0f2a3696bb1642757a0786",
+      "size": 2975862
+    },
+    {
+      "name": "SOURCE_CODE_AVAILABILITY.txt",
+      "sha256": "16da57722c496b2f6ed838cc6dad32200c592e0c2a9bceb10c40965222c631f0",
+      "size": 3902
+    },
+    {
+      "name": "COMPONENTS.json",
+      "sha256": "d330b9abe7576776e62630f2395fd204f55482ac66837f1272be4dd0fb7b25f7",
+      "size": 43985
+    },
+    {
+      "name": "_records.json",
+      "sha256": "4b6d47e3f69d8f4c2b8778a4e1787496eab41b5ee425668e87f90d29505c6584",
+      "size": 11315
+    },
+    {
+      "name": "LICENSE_SCAN_REPORT.md",
+      "sha256": "b7ed6df6d416f2f96ab10f1fb5590c939bf1c7a7dc0c0a7f199c2e3288e182a3",
+      "size": 2190
+    }
+  ]
+}

@@ -1,0 +1,1134 @@
+{
+  "schema": "audion.build_licenses.components.v1",
+  "project_license": "Apache-2.0",
+  "generated_utc": "2026-12-24T14:28:49Z",
+  "project_id": "audion-print-tools",
+  "project_name": "Audion Print Tools",
+  "scan_root": ".",
+  "components": [
+    {
+      "id": "audion-launcher",
+      "name": "Audion launcher",
+      "normalized_name": "audion-launcher",
+      "version": "bundled",
+      "license_summary": "Audion own code",
+      "license_expression": "Own",
+      "linkage": "own",
+      "source_kind": "audion-first-party",
+      "bundled": true,
+      "optional_runtime": false,
+      "provider": "",
+      "artifact_sha256": "fc8d1e23e2813b1c93afa767b5d37989899d892382b699b4b35aec91f3baf24f",
+      "artifact_path": "Start.exe",
+      "obligation_class": "permissive",
+      "redistributable": true,
+      "source_reference": null,
+      "legal_documents": [
+        {
+          "sha256": "f9aa24d322c0d39ff478dbcd0b3df9fa5514a44419e33fde66421029ec02a985",
+          "display_name": "NOTICE-Audion-Launcher.md",
+          "source_path": "audion-launcher-bundled/NOTICE-Audion-Launcher.md",
+          "raw_size": 419
+        }
+      ],
+      "metadata": {
+        "manifest": {
+          "name": "Audion launcher",
+          "version": "bundled",
+          "license": "Audion own code",
+          "source": "audion-first-party",
+          "whenPathExists": [
+            "Start.exe"
+          ],
+          "files": [
+            "files/NOTICE-Audion-Launcher.md"
+          ],
+          "obligation_class": "permissive",
+          "redistributable": true
+        }
+      },
+      "license_fingerprint": "3d34b48b986e72171636407e8241394892758ca2f4b323dd5023b828569cea85"
+    },
+    {
+      "id": "nuget-avalonia",
+      "name": "Avalonia",
+      "normalized_name": "avalonia",
+      "version": "12.1.4",
+      "license_summary": "MIT",
+      "license_expression": "MIT",
+      "linkage": "dynamic_library",
+      "source_kind": "dotnet-package",
+      "bundled": true,
+      "optional_runtime": false,
+      "provider": "Avalonia Team",
+      "artifact_sha256": "Vlz+ebY0PBVsTFXAPIpM+7ySgezMtyJ3GMMGmccHwxXXjgLF2x5+NMwO4AqrdM/lrUPZremnYNO6MSg1r1vuxw==",
+      "artifact_path": "",
+      "obligation_class": "permissive",
+      "redistributable": true,
+      "source_reference": {
+        "type": "upstream_pin",
+        "url": "https://github.com/AvaloniaUI/Avalonia/",
+        "version": "12.1.4",
+        "commit": "2d79ba55fae1b1e71c69f93a668080c9029e6a31"
+      },
+      "legal_documents": [
+        {
+          "sha256": "17d462d275b1834addfd4cc5d3a5394841b4aac745065fd99270a3a97d12bcf7",
+          "display_name": "LICENSE (MIT, as named by the package)",
+          "source_path": "nuget/Avalonia/12.1.4/Avalonia.nuspec",
+          "raw_size": 1324
+        }
+      ],
+      "metadata": {
+        "deps": [
+          "App/AudionPrintTools.deps.json"
+        ],
+        "runtime_pack": false,
+        "copyright": "Copyright 2013-2026 © The AvaloniaUI Project",
+        "nuget": "https://www.nuget.org/packages/Avalonia/12.1.4"
+      },
+      "license_fingerprint": "d7d2a4e8aa6da19c99514ad28abbf6ecd48d5aeb6c141007aa7b3dc4d2ec3292"
+    },
+    {
+      "id": "nuget-avalonia.angle.windows.natives",
+      "name": "Avalonia.Angle.Windows.Natives",
+      "normalized_name": "avalonia-angle-windows-natives",
+      "version": "2.1.27548.20260419",
+      "license_summary": "BSD-3-Clause",
+      "license_expression": "BSD-3-Clause",
+      "linkage": "dynamic_library",
+      "source_kind": "dotnet-package",
+      "bundled": true,
+      "optional_runtime": false,
+      "provider": "Avalonia Team",
+      "artifact_sha256": "l17nI3XVDN3oMnpjf2pnmJg0YTwK4m6NLsn/itAjDMdObTFxN77D5F1M9sRMSfViSY3KKcse1ROczwgoWLJsnA==",
+      "artifact_path": "",
+      "obligation_class": "permissive",
+      "redistributable": true,
+      "source_reference": {
+        "type": "upstream_pin",
+        "url": "https://github.com/AvaloniaUI/angle/",
+        "version": "2.1.27548.20260419",
+        "commit": "1c89805903c1482166356d3b950d474973180e61"
+      },
+      "legal_documents": [
+        {
+          "sha256": "bf4da21bd20bcfb5b60b7ecc67fa864a79be049e21d6178076887f178dd6c71a",
+          "display_name": "LICENSE",
+          "source_path": "nuget/Avalonia.Angle.Windows.Natives/2.1.27548.20260419/LICENSE",
+          "raw_size": 1675
+        }
+      ],
+      "metadata": {
+        "deps": [
+          "App/AudionPrintTools.deps.json"
+        ],
+        "runtime_pack": false,
+        "copyright": "Copyright 2013-2026 © The AvaloniaUI Project",
+        "nuget": "https://www.nuget.org/packages/Avalonia.Angle.Windows.Natives/2.1.27548.20260419"
+      },
+      "license_fingerprint": "8efc9089ce08fb495edaaab34a9abd4c207c647bcf659c8cbc45629f893c3aa0"
+    },
+    {
+      "id": "nuget-avalonia.desktop",
+      "name": "Avalonia.Desktop",
+      "normalized_name": "avalonia-desktop",
+      "version": "12.1.4",
+      "license_summary": "MIT",
+      "license_expression": "MIT",
+      "linkage": "dynamic_library",
+      "source_kind": "dotnet-package",
+      "bundled": true,
+      "optional_runtime": false,
+      "provider": "Avalonia Team",
+      "artifact_sha256": "2vrr0Ao77r3BoZSZ5BTg6rEb8N0987hw5H6lxtZkR8tpagiOTaL9a31Pi02jJha8es7Y+jJR8Qwis7PMQRjytg==",
+      "artifact_path": "",
+      "obligation_class": "permissive",
+      "redistributable": true,
+      "source_reference": {
+        "type": "upstream_pin",
+        "url": "https://github.com/AvaloniaUI/Avalonia/",
+        "version": "12.1.4",
+        "commit": "2d79ba55fae1b1e71c69f93a668080c9029e6a31"
+      },
+      "legal_documents": [
+        {
+          "sha256": "17d462d275b1834addfd4cc5d3a5394841b4aac745065fd99270a3a97d12bcf7",
+          "display_name": "LICENSE (MIT, as named by the package)",
+          "source_path": "nuget/Avalonia.Desktop/12.1.4/Avalonia.Desktop.nuspec",
+          "raw_size": 1324
+        }
+      ],
+      "metadata": {
+        "deps": [
+          "App/AudionPrintTools.deps.json"
+        ],
+        "runtime_pack": false,
+        "copyright": "Copyright 2013-2026 © The AvaloniaUI Project",
+        "nuget": "https://www.nuget.org/packages/Avalonia.Desktop/12.1.4"
+      },
+      "license_fingerprint": "67918349d1ee949992bcbdf55598531cf08bb5139d2849421b07e67ba2c8932b"
+    },
+    {
+      "id": "nuget-avalonia.fonts.inter",
+      "name": "Avalonia.Fonts.Inter",
+      "normalized_name": "avalonia-fonts-inter",
+      "version": "12.1.4",
+      "license_summary": "MIT",
+      "license_expression": "MIT",
+      "linkage": "dynamic_library",
+      "source_kind": "dotnet-package",
+      "bundled": true,
+      "optional_runtime": false,
+      "provider": "Avalonia Team",
+      "artifact_sha256": "PqzIALObVJ3ZUpfYDkoNNkijaVBUGVrHqAyWPkE39aJrPukbMv49aGMhS+c5HiW1s+/iuo3fW+ISOk34GOc0iw==",
+      "artifact_path": "",
+      "obligation_class": "permissive",
+      "redistributable": true,
+      "source_reference": {
+        "type": "upstream_pin",
+        "url": "https://github.com/AvaloniaUI/Avalonia/",
+        "version": "12.1.4",
+        "commit": "2d79ba55fae1b1e71c69f93a668080c9029e6a31"
+      },
+      "legal_documents": [
+        {
+          "sha256": "17d462d275b1834addfd4cc5d3a5394841b4aac745065fd99270a3a97d12bcf7",
+          "display_name": "LICENSE (MIT, as named by the package)",
+          "source_path": "nuget/Avalonia.Fonts.Inter/12.1.4/Avalonia.Fonts.Inter.nuspec",
+          "raw_size": 1324
+        }
+      ],
+      "metadata": {
+        "deps": [
+          "App/AudionPrintTools.deps.json"
+        ],
+        "runtime_pack": false,
+        "copyright": "Copyright 2013-2026 © The AvaloniaUI Project",
+        "nuget": "https://www.nuget.org/packages/Avalonia.Fonts.Inter/12.1.4"
+      },
+      "license_fingerprint": "3862838fafd10968472ffc9ffc12fe39a066db10ba3f80e9362736e06f1a4697"
+    },
+    {
+      "id": "nuget-avalonia.freedesktop",
+      "name": "Avalonia.FreeDesktop",
+      "normalized_name": "avalonia-freedesktop",
+      "version": "12.1.4",
+      "license_summary": "MIT",
+      "license_expression": "MIT",
+      "linkage": "dynamic_library",
+      "source_kind": "dotnet-package",
+      "bundled": true,
+      "optional_runtime": false,
+      "provider": "Avalonia Team",
+      "artifact_sha256": "EDM2mqO+eU7/0gLrIyObkt/q6DiBRbGSbzZ72J87K2JHTYEXtOT/quOpWv6bOKsDQGBPBkjI+s0OwFUxPmCP2A==",
+      "artifact_path": "",
+      "obligation_class": "permissive",
+      "redistributable": true,
+      "source_reference": {
+        "type": "upstream_pin",
+        "url": "https://github.com/AvaloniaUI/Avalonia/",
+        "version": "12.1.4",
+        "commit": "2d79ba55fae1b1e71c69f93a668080c9029e6a31"
+      },
+      "legal_documents": [
+        {
+          "sha256": "17d462d275b1834addfd4cc5d3a5394841b4aac745065fd99270a3a97d12bcf7",
+          "display_name": "LICENSE (MIT, as named by the package)",
+          "source_path": "nuget/Avalonia.FreeDesktop/12.1.4/Avalonia.FreeDesktop.nuspec",
+          "raw_size": 1324
+        }
+      ],
+      "metadata": {
+        "deps": [
+          "App/AudionPrintTools.deps.json"
+        ],
+        "runtime_pack": false,
+        "copyright": "Copyright 2013-2026 © The AvaloniaUI Project",
+        "nuget": "https://www.nuget.org/packages/Avalonia.FreeDesktop/12.1.4"
+      },
+      "license_fingerprint": "650893d49ccfa5497567cc041b432a18d4458ba012752bd617e513b9ddde2d5e"
+    },
+    {
+      "id": "nuget-avalonia.freedesktop.atspi",
+      "name": "Avalonia.FreeDesktop.AtSpi",
+      "normalized_name": "avalonia-freedesktop-atspi",
+      "version": "12.1.4",
+      "license_summary": "MIT",
+      "license_expression": "MIT",
+      "linkage": "dynamic_library",
+      "source_kind": "dotnet-package",
+      "bundled": true,
+      "optional_runtime": false,
+      "provider": "Avalonia Team",
+      "artifact_sha256": "ulmTyv+D8euk4n4qFXTP9vyScNbRz+/SuMrdDeoGFLQW00Me1MGA1vBbaiDcdp8VgyfoeRDlq7tQGtwWOf8ZJg==",
+      "artifact_path": "",
+      "obligation_class": "permissive",
+      "redistributable": true,
+      "source_reference": {
+        "type": "upstream_pin",
+        "url": "https://github.com/AvaloniaUI/Avalonia/",
+        "version": "12.1.4",
+        "commit": "2d79ba55fae1b1e71c69f93a668080c9029e6a31"
+      },
+      "legal_documents": [
+        {
+          "sha256": "17d462d275b1834addfd4cc5d3a5394841b4aac745065fd99270a3a97d12bcf7",
+          "display_name": "LICENSE (MIT, as named by the package)",
+          "source_path": "nuget/Avalonia.FreeDesktop.AtSpi/12.1.4/Avalonia.FreeDesktop.AtSpi.nuspec",
+          "raw_size": 1324
+        }
+      ],
+      "metadata": {
+        "deps": [
+          "App/AudionPrintTools.deps.json"
+        ],
+        "runtime_pack": false,
+        "copyright": "Copyright 2013-2026 © The AvaloniaUI Project",
+        "nuget": "https://www.nuget.org/packages/Avalonia.FreeDesktop.AtSpi/12.1.4"
+      },
+      "license_fingerprint": "6c039d32954613d34a330bfdfd1b8bc1732349b99bb182e2717159604327a75f"
+    },
+    {
+      "id": "nuget-avalonia.harfbuzz",
+      "name": "Avalonia.HarfBuzz",
+      "normalized_name": "avalonia-harfbuzz",
+      "version": "12.1.4",
+      "license_summary": "MIT",
+      "license_expression": "MIT",
+      "linkage": "dynamic_library",
+      "source_kind": "dotnet-package",
+      "bundled": true,
+      "optional_runtime": false,
+      "provider": "Avalonia Team",
+      "artifact_sha256": "PxaJL9P/Zn6w89kLokuLcWDnj+w4erpfp57SiDN4JhX4NI2qPLJEmxgogTwyXjCUE8vq7Jg7kjH/z5D2jeGAhA==",
+      "artifact_path": "",
+      "obligation_class": "permissive",
+      "redistributable": true,
+      "source_reference": {
+        "type": "upstream_pin",
+        "url": "https://github.com/AvaloniaUI/Avalonia/",
+        "version": "12.1.4",
+        "commit": "2d79ba55fae1b1e71c69f93a668080c9029e6a31"
+      },
+      "legal_documents": [
+        {
+          "sha256": "17d462d275b1834addfd4cc5d3a5394841b4aac745065fd99270a3a97d12bcf7",
+          "display_name": "LICENSE (MIT, as named by the package)",
+          "source_path": "nuget/Avalonia.HarfBuzz/12.1.4/Avalonia.HarfBuzz.nuspec",
+          "raw_size": 1324
+        }
+      ],
+      "metadata": {
+        "deps": [
+          "App/AudionPrintTools.deps.json"
+        ],
+        "runtime_pack": false,
+        "copyright": "Copyright 2013-2026 © The AvaloniaUI Project",
+        "nuget": "https://www.nuget.org/packages/Avalonia.HarfBuzz/12.1.4"
+      },
+      "license_fingerprint": "f84492a2f69bafbadf04e9980b912ab918fe21be539bc5f131a178a4e7982f92"
+    },
+    {
+      "id": "nuget-avalonia.native",
+      "name": "Avalonia.Native",
+      "normalized_name": "avalonia-native",
+      "version": "12.1.4",
+      "license_summary": "MIT",
+      "license_expression": "MIT",
+      "linkage": "dynamic_library",
+      "source_kind": "dotnet-package",
+      "bundled": true,
+      "optional_runtime": false,
+      "provider": "Avalonia Team",
+      "artifact_sha256": "to73yCbFWzRNs3gyuBG2QkRsrpjnGrEVwkhtAsJLbPAKFjP/M0YDeb4MPMN3wGlpwCFdz9L8R8iAivyNet5+5g==",
+      "artifact_path": "",
+      "obligation_class": "permissive",
+      "redistributable": true,
+      "source_reference": {
+        "type": "upstream_pin",
+        "url": "https://github.com/AvaloniaUI/Avalonia/",
+        "version": "12.1.4",
+        "commit": "2d79ba55fae1b1e71c69f93a668080c9029e6a31"
+      },
+      "legal_documents": [
+        {
+          "sha256": "17d462d275b1834addfd4cc5d3a5394841b4aac745065fd99270a3a97d12bcf7",
+          "display_name": "LICENSE (MIT, as named by the package)",
+          "source_path": "nuget/Avalonia.Native/12.1.4/Avalonia.Native.nuspec",
+          "raw_size": 1324
+        }
+      ],
+      "metadata": {
+        "deps": [
+          "App/AudionPrintTools.deps.json"
+        ],
+        "runtime_pack": false,
+        "copyright": "Copyright 2013-2026 © The AvaloniaUI Project",
+        "nuget": "https://www.nuget.org/packages/Avalonia.Native/12.1.4"
+      },
+      "license_fingerprint": "536042aa3760c3901789bf6634cef44fdf701e2bd1fdd6f8b7f6de4ef931ecac"
+    },
+    {
+      "id": "nuget-avalonia.remote.protocol",
+      "name": "Avalonia.Remote.Protocol",
+      "normalized_name": "avalonia-remote-protocol",
+      "version": "12.1.4",
+      "license_summary": "MIT",
+      "license_expression": "MIT",
+      "linkage": "dynamic_library",
+      "source_kind": "dotnet-package",
+      "bundled": true,
+      "optional_runtime": false,
+      "provider": "Avalonia Team",
+      "artifact_sha256": "9ajC+Ff+U9S21JJKGbJgnwp9fY+zwJG+bSEC//o/vJU2M6IEMRGp+D1+AUoqTR79FAA/iDYgf4f4EF4PZKhZsg==",
+      "artifact_path": "",
+      "obligation_class": "permissive",
+      "redistributable": true,
+      "source_reference": {
+        "type": "upstream_pin",
+        "url": "https://github.com/AvaloniaUI/Avalonia/",
+        "version": "12.1.4",
+        "commit": "2d79ba55fae1b1e71c69f93a668080c9029e6a31"
+      },
+      "legal_documents": [
+        {
+          "sha256": "17d462d275b1834addfd4cc5d3a5394841b4aac745065fd99270a3a97d12bcf7",
+          "display_name": "LICENSE (MIT, as named by the package)",
+          "source_path": "nuget/Avalonia.Remote.Protocol/12.1.4/Avalonia.Remote.Protocol.nuspec",
+          "raw_size": 1324
+        }
+      ],
+      "metadata": {
+        "deps": [
+          "App/AudionPrintTools.deps.json"
+        ],
+        "runtime_pack": false,
+        "copyright": "Copyright 2013-2026 © The AvaloniaUI Project",
+        "nuget": "https://www.nuget.org/packages/Avalonia.Remote.Protocol/12.1.4"
+      },
+      "license_fingerprint": "5dd00cd52942a23188249bea543f2ccca72d112ff52f5e4e7e3b53e257ce585e"
+    },
+    {
+      "id": "nuget-avalonia.skia",
+      "name": "Avalonia.Skia",
+      "normalized_name": "avalonia-skia",
+      "version": "12.1.4",
+      "license_summary": "MIT",
+      "license_expression": "MIT",
+      "linkage": "dynamic_library",
+      "source_kind": "dotnet-package",
+      "bundled": true,
+      "optional_runtime": false,
+      "provider": "Avalonia Team",
+      "artifact_sha256": "BA6B1Up9AcX4JmnskD6FyxF+ZEowXDhGvzw1lG+Xx6sQO0VyOE2yDoAmD/S2EsYZUukPfRUJmIyjeM//WdZAxA==",
+      "artifact_path": "",
+      "obligation_class": "permissive",
+      "redistributable": true,
+      "source_reference": {
+        "type": "upstream_pin",
+        "url": "https://github.com/AvaloniaUI/Avalonia/",
+        "version": "12.1.4",
+        "commit": "2d79ba55fae1b1e71c69f93a668080c9029e6a31"
+      },
+      "legal_documents": [
+        {
+          "sha256": "17d462d275b1834addfd4cc5d3a5394841b4aac745065fd99270a3a97d12bcf7",
+          "display_name": "LICENSE (MIT, as named by the package)",
+          "source_path": "nuget/Avalonia.Skia/12.1.4/Avalonia.Skia.nuspec",
+          "raw_size": 1324
+        }
+      ],
+      "metadata": {
+        "deps": [
+          "App/AudionPrintTools.deps.json"
+        ],
+        "runtime_pack": false,
+        "copyright": "Copyright 2013-2026 © The AvaloniaUI Project",
+        "nuget": "https://www.nuget.org/packages/Avalonia.Skia/12.1.4"
+      },
+      "license_fingerprint": "3dc25cc6a9f3f537c977ea25996db41a48dd261a85abe9423a88becbe5d80930"
+    },
+    {
+      "id": "nuget-avalonia.themes.fluent",
+      "name": "Avalonia.Themes.Fluent",
+      "normalized_name": "avalonia-themes-fluent",
+      "version": "12.1.4",
+      "license_summary": "MIT",
+      "license_expression": "MIT",
+      "linkage": "dynamic_library",
+      "source_kind": "dotnet-package",
+      "bundled": true,
+      "optional_runtime": false,
+      "provider": "Avalonia Team",
+      "artifact_sha256": "vx7P4as07WLQqA2mhMy4iBsqhkWEGwZI7g9Rd2DlJgz3uKS2tSvY6nZqHq3sWMFDBYBT65jkTsetPrgV8oprsQ==",
+      "artifact_path": "",
+      "obligation_class": "permissive",
+      "redistributable": true,
+      "source_reference": {
+        "type": "upstream_pin",
+        "url": "https://github.com/AvaloniaUI/Avalonia/",
+        "version": "12.1.4",
+        "commit": "2d79ba55fae1b1e71c69f93a668080c9029e6a31"
+      },
+      "legal_documents": [
+        {
+          "sha256": "17d462d275b1834addfd4cc5d3a5394841b4aac745065fd99270a3a97d12bcf7",
+          "display_name": "LICENSE (MIT, as named by the package)",
+          "source_path": "nuget/Avalonia.Themes.Fluent/12.1.4/Avalonia.Themes.Fluent.nuspec",
+          "raw_size": 1324
+        }
+      ],
+      "metadata": {
+        "deps": [
+          "App/AudionPrintTools.deps.json"
+        ],
+        "runtime_pack": false,
+        "copyright": "Copyright 2013-2026 © The AvaloniaUI Project",
+        "nuget": "https://www.nuget.org/packages/Avalonia.Themes.Fluent/12.1.4"
+      },
+      "license_fingerprint": "920cd4a6f6a05fe44462cf6631618af1aa45e12026bf7554c553fa7d9edc9c7e"
+    },
+    {
+      "id": "nuget-avalonia.win32",
+      "name": "Avalonia.Win32",
+      "normalized_name": "avalonia-win32",
+      "version": "12.1.4",
+      "license_summary": "MIT",
+      "license_expression": "MIT",
+      "linkage": "dynamic_library",
+      "source_kind": "dotnet-package",
+      "bundled": true,
+      "optional_runtime": false,
+      "provider": "Avalonia Team",
+      "artifact_sha256": "N/Ra73KLQBoQOcnpROWdCA49vCFij8MSyU7MFv8JWMxcQvkG98K19/hmdcyiqB/B1sBahyZuHgIsoO8ryajC0g==",
+      "artifact_path": "",
+      "obligation_class": "permissive",
+      "redistributable": true,
+      "source_reference": {
+        "type": "upstream_pin",
+        "url": "https://github.com/AvaloniaUI/Avalonia/",
+        "version": "12.1.4",
+        "commit": "2d79ba55fae1b1e71c69f93a668080c9029e6a31"
+      },
+      "legal_documents": [
+        {
+          "sha256": "17d462d275b1834addfd4cc5d3a5394841b4aac745065fd99270a3a97d12bcf7",
+          "display_name": "LICENSE (MIT, as named by the package)",
+          "source_path": "nuget/Avalonia.Win32/12.1.4/Avalonia.Win32.nuspec",
+          "raw_size": 1324
+        }
+      ],
+      "metadata": {
+        "deps": [
+          "App/AudionPrintTools.deps.json"
+        ],
+        "runtime_pack": false,
+        "copyright": "Copyright 2013-2026 © The AvaloniaUI Project",
+        "nuget": "https://www.nuget.org/packages/Avalonia.Win32/12.1.4"
+      },
+      "license_fingerprint": "323932cd985214f62281490dc30ef19bea14e1e98894d26b3968e078a7c0650e"
+    },
+    {
+      "id": "nuget-avalonia.x11",
+      "name": "Avalonia.X11",
+      "normalized_name": "avalonia-x11",
+      "version": "12.1.4",
+      "license_summary": "MIT",
+      "license_expression": "MIT",
+      "linkage": "dynamic_library",
+      "source_kind": "dotnet-package",
+      "bundled": true,
+      "optional_runtime": false,
+      "provider": "Avalonia Team",
+      "artifact_sha256": "LMlL3GGN7l7VfdowNf4hz/zyZQeMvYe/HFphoobbq4o1C1thZRSC3dxfRlQxe2M259f18dXveEWduyZLycXCJg==",
+      "artifact_path": "",
+      "obligation_class": "permissive",
+      "redistributable": true,
+      "source_reference": {
+        "type": "upstream_pin",
+        "url": "https://github.com/AvaloniaUI/Avalonia/",
+        "version": "12.1.4",
+        "commit": "2d79ba55fae1b1e71c69f93a668080c9029e6a31"
+      },
+      "legal_documents": [
+        {
+          "sha256": "17d462d275b1834addfd4cc5d3a5394841b4aac745065fd99270a3a97d12bcf7",
+          "display_name": "LICENSE (MIT, as named by the package)",
+          "source_path": "nuget/Avalonia.X11/12.1.4/Avalonia.X11.nuspec",
+          "raw_size": 1324
+        }
+      ],
+      "metadata": {
+        "deps": [
+          "App/AudionPrintTools.deps.json"
+        ],
+        "runtime_pack": false,
+        "copyright": "Copyright 2013-2026 © The AvaloniaUI Project",
+        "nuget": "https://www.nuget.org/packages/Avalonia.X11/12.1.4"
+      },
+      "license_fingerprint": "bd3a54bd779e630d1dbc2007f1329f9de8a516726e5cb88480df65d7c7782ece"
+    },
+    {
+      "id": "embedded-hairline",
+      "name": "Hairline Icons",
+      "normalized_name": "hairline-icons",
+      "version": "0.1.0",
+      "license_summary": "MIT",
+      "license_expression": "MIT",
+      "linkage": "embedded_asset",
+      "source_kind": "embedded-asset",
+      "bundled": true,
+      "optional_runtime": false,
+      "provider": "Hairline UI",
+      "artifact_sha256": "",
+      "artifact_path": "",
+      "obligation_class": "notice",
+      "redistributable": true,
+      "source_reference": {
+        "type": "upstream",
+        "url": "https://hairlineui.com/icons",
+        "version": "0.1.0"
+      },
+      "legal_documents": [
+        {
+          "sha256": "bd8bffdd06c79e85eb3f268c44709f78dad3f4750c4a08257d650fe1262697c5",
+          "display_name": "Hairline Icons MIT License",
+          "source_path": "Hairline Icons 0.1.0 LICENSE",
+          "raw_size": 1068
+        }
+      ],
+      "metadata": {
+        "embedded_in": [
+          "Source/Ui.cs"
+        ],
+        "embedding": "Hairline Icons Outline 0.1.0 SVG paths in the embedded icon table."
+      },
+      "license_fingerprint": "ed411e6118b5ffcc90de70e000d6d7b9b159fc3676f8a518faa1b0536be7577c"
+    },
+    {
+      "id": "nuget-harfbuzzsharp",
+      "name": "HarfBuzzSharp",
+      "normalized_name": "harfbuzzsharp",
+      "version": "8.3.1.3",
+      "license_summary": "MIT",
+      "license_expression": "MIT",
+      "linkage": "dynamic_library",
+      "source_kind": "dotnet-package",
+      "bundled": true,
+      "optional_runtime": false,
+      "provider": "Microsoft",
+      "artifact_sha256": "NGZ2+ZVNPM+NdHB/asW0/ykWngyHWwcqjrbN2nDeH1B/aptPGlCUl8wkQ2cSJxw5fdWgdmIPmNuTPWpLwNVXWg==",
+      "artifact_path": "",
+      "obligation_class": "permissive",
+      "redistributable": true,
+      "source_reference": {
+        "type": "upstream_pin",
+        "url": "https://go.microsoft.com/fwlink/?linkid=868515",
+        "version": "8.3.1.3",
+        "commit": "2888c737ad016d584c74525e2d35db5097ea8576"
+      },
+      "legal_documents": [
+        {
+          "sha256": "4319f2fc2c635aa1d97672ec2ea84a93bc99ea4e9d4cfbeccd046be0a90c2415",
+          "display_name": "LICENSE.txt",
+          "source_path": "nuget/HarfBuzzSharp/8.3.1.3/LICENSE.txt",
+          "raw_size": 1129
+        }
+      ],
+      "metadata": {
+        "deps": [
+          "App/AudionPrintTools.deps.json"
+        ],
+        "runtime_pack": false,
+        "copyright": "© Microsoft Corporation. All rights reserved.",
+        "nuget": "https://www.nuget.org/packages/HarfBuzzSharp/8.3.1.3"
+      },
+      "license_fingerprint": "fa3328f27a3f7eb4f12a67b64f31796df33e89cd66794f3c30b3a52dda555ea0"
+    },
+    {
+      "id": "nuget-harfbuzzsharp.nativeassets.win32",
+      "name": "HarfBuzzSharp.NativeAssets.Win32",
+      "normalized_name": "harfbuzzsharp-nativeassets-win32",
+      "version": "8.3.1.3",
+      "license_summary": "MIT",
+      "license_expression": "MIT",
+      "linkage": "dynamic_library",
+      "source_kind": "dotnet-package",
+      "bundled": true,
+      "optional_runtime": false,
+      "provider": "Microsoft",
+      "artifact_sha256": "bx8CE8Js+XGX8PUxAHCBDEORt5aaBYtMN4Hr9QFs57Xithh6yjUyYqksizH6eRDhJkwsGI+SXWmPmMm8lZC9Pw==",
+      "artifact_path": "",
+      "obligation_class": "permissive",
+      "redistributable": true,
+      "source_reference": {
+        "type": "upstream_pin",
+        "url": "https://go.microsoft.com/fwlink/?linkid=868515",
+        "version": "8.3.1.3",
+        "commit": "2888c737ad016d584c74525e2d35db5097ea8576"
+      },
+      "legal_documents": [
+        {
+          "sha256": "4319f2fc2c635aa1d97672ec2ea84a93bc99ea4e9d4cfbeccd046be0a90c2415",
+          "display_name": "LICENSE.txt",
+          "source_path": "nuget/HarfBuzzSharp.NativeAssets.Win32/8.3.1.3/LICENSE.txt",
+          "raw_size": 1129
+        },
+        {
+          "sha256": "eb2375b37d758843f0fab75b96f3bdf9f5c98e433b1869af903dfe00f460c873",
+          "display_name": "THIRD-PARTY-NOTICES.txt",
+          "source_path": "nuget/HarfBuzzSharp.NativeAssets.Win32/8.3.1.3/THIRD-PARTY-NOTICES.txt",
+          "raw_size": 139775
+        }
+      ],
+      "metadata": {
+        "deps": [
+          "App/AudionPrintTools.deps.json"
+        ],
+        "runtime_pack": false,
+        "copyright": "© Microsoft Corporation. All rights reserved.",
+        "nuget": "https://www.nuget.org/packages/HarfBuzzSharp.NativeAssets.Win32/8.3.1.3"
+      },
+      "license_fingerprint": "ad04de6c2bcffa6779dbb2110f68eefd282abaeb660ca28dcc16869e11c96c84"
+    },
+    {
+      "id": "embedded-inter",
+      "name": "Inter",
+      "normalized_name": "inter",
+      "version": "3.019",
+      "license_summary": "OFL-1.1",
+      "license_expression": "OFL-1.1",
+      "linkage": "data",
+      "source_kind": "embedded-asset",
+      "bundled": true,
+      "optional_runtime": false,
+      "provider": "The Inter Project Authors",
+      "artifact_sha256": "",
+      "artifact_path": "",
+      "obligation_class": "notice",
+      "redistributable": true,
+      "source_reference": {
+        "type": "upstream",
+        "url": "https://github.com/rsms/inter",
+        "version": "3.019"
+      },
+      "legal_documents": [
+        {
+          "sha256": "5cfd4b1a4302f0828b4d2756b7927f37008767a0f1ec2c30f1238cbc9c43fdea",
+          "display_name": "Inter: copyright as the font states it, SIL Open Font License 1.1",
+          "source_path": "copyright line read from the name table of the Inter faces inside Avalonia.Fonts.Inter 12.1.3; the licence text is the OFL 1.1 file as the JetBrains Mono package ships it, below its own copyright line",
+          "raw_size": 4377
+        }
+      ],
+      "metadata": {
+        "embedded_in": [
+          "Source/Program.cs"
+        ],
+        "embedding": "The Inter font inside the NuGet package Avalonia.Fonts.Inter, loaded by .WithInterFont(). The package states MIT for its own code and says nothing of the font; the font states its copyright and the SIL Open Font License 1.1 in its name table.",
+        "linkage": "data"
+      },
+      "license_fingerprint": "64c6abff57f3c23b88e6b7a326ae5cfa1147609bc47ee7d1f8250a693ee96b3c"
+    },
+    {
+      "id": "nuget-microcom.runtime",
+      "name": "MicroCom.Runtime",
+      "normalized_name": "microcom-runtime",
+      "version": "0.11.6",
+      "license_summary": "MIT",
+      "license_expression": "MIT",
+      "linkage": "dynamic_library",
+      "source_kind": "dotnet-package",
+      "bundled": true,
+      "optional_runtime": false,
+      "provider": "MicroCom.Runtime",
+      "artifact_sha256": "NdNWGDiZ6eS/Mf/9+QHR91cj1K7Hy+PX9yrHI/zM7xFYuj9IWT2uxtB6sCHjrnxAeLV9fut1R6zHDUGKX6f9lQ==",
+      "artifact_path": "",
+      "obligation_class": "permissive",
+      "redistributable": true,
+      "source_reference": {
+        "type": "upstream_pin",
+        "url": "https://github.com/kekekeks/MicroCom",
+        "version": "0.11.6",
+        "commit": "76785efcafd91b5902fd19dd11145f6dd655b7b4"
+      },
+      "legal_documents": [
+        {
+          "sha256": "b55cda818ffa577849a592cdb09dd7efe3a369690cd90d4639439e79ae9170a2",
+          "display_name": "LICENSE (MIT, as named by the package)",
+          "source_path": "nuget/MicroCom.Runtime/0.11.6/MicroCom.Runtime.nuspec",
+          "raw_size": 1312
+        }
+      ],
+      "metadata": {
+        "deps": [
+          "App/AudionPrintTools.deps.json"
+        ],
+        "runtime_pack": false,
+        "copyright": "Copyright 2021 © Nikita Tsukanov",
+        "nuget": "https://www.nuget.org/packages/MicroCom.Runtime/0.11.6"
+      },
+      "license_fingerprint": "df69c0b431654a22898dfb4920de038f05d29c465b3b5b680b909fdf3ab4440f"
+    },
+    {
+      "id": "pdfium-bblanchon-win-x64",
+      "name": "PDFium (bblanchon win-x64)",
+      "normalized_name": "pdfium-bblanchon-win-x64",
+      "version": "8218",
+      "license_summary": "BSD-3-Clause (PDFium), MIT (packaging) and bundled third-party notices",
+      "license_expression": "BSD-3-Clause AND MIT",
+      "linkage": "dynamic_library",
+      "source_kind": "native-library",
+      "bundled": true,
+      "optional_runtime": false,
+      "provider": "",
+      "artifact_sha256": "e8c940637b9c5257dacb12652dd2fc6ed0c8df35e71abc50df1be940d3e9204d",
+      "artifact_path": "App/pdfium.dll",
+      "obligation_class": "notice",
+      "redistributable": true,
+      "source_reference": {
+        "type": "upstream_pin",
+        "url": "https://github.com/bblanchon/pdfium-binaries/releases/download/chromium/8218/pdfium-win-x64.tgz",
+        "version": "8218",
+        "sha256": "b2618ee0062c49b784d42457f8ec9a7fa600f2068f3a3da29abed81966eae6ec"
+      },
+      "legal_documents": [
+        {
+          "sha256": "ba26c1263131696b86c10496b5066b918a20b7161822a80c274d0080105f6c93",
+          "display_name": "LICENSE",
+          "source_path": "pdfium-bblanchon-win-x64-8218/LICENSE",
+          "raw_size": 1184
+        },
+        {
+          "sha256": "e55522d81edc687a341a4411e0776e54ca654e90147f354a90458aaced4116af",
+          "display_name": "icu.txt",
+          "source_path": "pdfium-bblanchon-win-x64-8218/icu.txt",
+          "raw_size": 28286
+        },
+        {
+          "sha256": "7312b68c5b25e9bf2b828706fb4e29588f22705112f411fd42e1f7d84c3d139a",
+          "display_name": "lcms.txt",
+          "source_path": "pdfium-bblanchon-win-x64-8218/lcms.txt",
+          "raw_size": 1353
+        },
+        {
+          "sha256": "2935ca50d86084237a0a7910914c0b1609b2d102dd3dd21ef006b6c3d0326fb2",
+          "display_name": "zlib.txt",
+          "source_path": "pdfium-bblanchon-win-x64-8218/zlib.txt",
+          "raw_size": 1327
+        },
+        {
+          "sha256": "c110d3ea2ad77467ce0dcff7d3337e6c8be8049a5103f4b9bd5fd911a77972e5",
+          "display_name": "agg23.txt",
+          "source_path": "pdfium-bblanchon-win-x64-8218/agg23.txt",
+          "raw_size": 725
+        },
+        {
+          "sha256": "34cb75d73943f10a7f9a3b0e3e7bf8ef271065eedcb0d47481e7c831b637aeae",
+          "display_name": "abseil.txt",
+          "source_path": "pdfium-bblanchon-win-x64-8218/abseil.txt",
+          "raw_size": 11564
+        },
+        {
+          "sha256": "3d180008e36922a4e8daec11c34c7af264fed5962d07924aea928c38e8663c94",
+          "display_name": "brotli.txt",
+          "source_path": "pdfium-bblanchon-win-x64-8218/brotli.txt",
+          "raw_size": 1103
+        },
+        {
+          "sha256": "2b2cc1180c7e6988328ad2033b04b80117419db9c4c584918bbb3cfec7e9364f",
+          "display_name": "libyuv.txt",
+          "source_path": "pdfium-bblanchon-win-x64-8218/libyuv.txt",
+          "raw_size": 1535
+        },
+        {
+          "sha256": "961eacd9633fff6d051db7208b755e9210e30efac7adec3e6a6d52798f0ccf0e",
+          "display_name": "pdfium.txt",
+          "source_path": "pdfium-bblanchon-win-x64-8218/pdfium.txt",
+          "raw_size": 12818
+        },
+        {
+          "sha256": "50e6751797c50dedd75ef1b8a0d9e42f5f8472e9fbce91f34718e9f97b0c780a",
+          "display_name": "highway.txt",
+          "source_path": "pdfium-bblanchon-win-x64-8218/highway.txt",
+          "raw_size": 11357
+        },
+        {
+          "sha256": "fc8dbc04e03ad4efc08a647ffe7f995b811a95bc04c0e85a56d5277c6593fa5f",
+          "display_name": "simdutf.txt",
+          "source_path": "pdfium-bblanchon-win-x64-8218/simdutf.txt",
+          "raw_size": 1077
+        },
+        {
+          "sha256": "930a704da82f21cdffad86aefc7034c18abdd0be140e3f519fa57dfa529fb44a",
+          "display_name": "freetype.txt",
+          "source_path": "pdfium-bblanchon-win-x64-8218/freetype.txt",
+          "raw_size": 6741
+        },
+        {
+          "sha256": "ba8f810f2455c2f08e2d56bb49b72f37fcf68f1f4fade38977cfd7372050ad64",
+          "display_name": "harfbuzz.txt",
+          "source_path": "pdfium-bblanchon-win-x64-8218/harfbuzz.txt",
+          "raw_size": 2013
+        },
+        {
+          "sha256": "ebcd9bbf783a73d05c53ba4d586b8d5813dcdf3bbec50265860ccc885e606f47",
+          "display_name": "llvm-libc.txt",
+          "source_path": "pdfium-bblanchon-win-x64-8218/llvm-libc.txt",
+          "raw_size": 15418
+        },
+        {
+          "sha256": "e562f3f974ced7e69dd1db77b820b36bcf8f30377f1aa105723fba449c53c4e6",
+          "display_name": "fast_float.txt",
+          "source_path": "pdfium-bblanchon-win-x64-8218/fast_float.txt",
+          "raw_size": 1106
+        },
+        {
+          "sha256": "c5ab0890a737c2dfa7ba675036554f6d17741d98629b0c2a145354d00617e6b2",
+          "display_name": "libopenjpeg.txt",
+          "source_path": "pdfium-bblanchon-win-x64-8218/libopenjpeg.txt",
+          "raw_size": 1794
+        },
+        {
+          "sha256": "96f5b328adbb78eeaaec6980d73fd558cb1e4d62560ed615646bc3cf5e532430",
+          "display_name": "libjpeg_turbo.md",
+          "source_path": "pdfium-bblanchon-win-x64-8218/libjpeg_turbo.md",
+          "raw_size": 5755
+        },
+        {
+          "sha256": "75815e3bf6484201a3c3d17a1bbf10f2e8e3237f84df10a2357ea896db2a81d6",
+          "display_name": "libjpeg_turbo.ijg",
+          "source_path": "pdfium-bblanchon-win-x64-8218/libjpeg_turbo.ijg",
+          "raw_size": 13059
+        },
+        {
+          "sha256": "70521512ff342bebb9e22d1b26a237519a1e88b8e969f375e57e5164aaa8c2e8",
+          "display_name": "rust-library.html",
+          "source_path": "pdfium-bblanchon-win-x64-8218/rust-library.html",
+          "raw_size": 2611128
+        },
+        {
+          "sha256": "c9bff75738922193e67fa726fa225535870d2aa1059f91452c411736284ad566",
+          "display_name": "dragonbox-Boost.txt",
+          "source_path": "pdfium-bblanchon-win-x64-8218/dragonbox-Boost.txt",
+          "raw_size": 1361
+        },
+        {
+          "sha256": "e31299d4b9e58d3810cc63f4fc60e9390462112a6f6649f21a2ada6b2b999d7e",
+          "display_name": "dragonbox-Apache2-LLVM.txt",
+          "source_path": "pdfium-bblanchon-win-x64-8218/dragonbox-Apache2-LLVM.txt",
+          "raw_size": 12480
+        }
+      ],
+      "metadata": {
+        "manifest": {
+          "name": "PDFium (bblanchon win-x64)",
+          "version": "8218",
+          "license": "BSD-3-Clause (PDFium), MIT (packaging) and bundled third-party notices",
+          "source": "native-library",
+          "whenPathExists": [
+            "App/pdfium.dll"
+          ],
+          "releaseFiles": [
+            "App/third-party/pdfium/LICENSE",
+            "App/third-party/pdfium/licenses/abseil.txt",
+            "App/third-party/pdfium/licenses/agg23.txt",
+            "App/third-party/pdfium/licenses/brotli.txt",
+            "App/third-party/pdfium/licenses/dragonbox-Apache2-LLVM.txt",
+            "App/third-party/pdfium/licenses/dragonbox-Boost.txt",
+            "App/third-party/pdfium/licenses/fast_float.txt",
+            "App/third-party/pdfium/licenses/freetype.txt",
+            "App/third-party/pdfium/licenses/harfbuzz.txt",
+            "App/third-party/pdfium/licenses/highway.txt",
+            "App/third-party/pdfium/licenses/icu.txt",
+            "App/third-party/pdfium/licenses/lcms.txt",
+            "App/third-party/pdfium/licenses/libjpeg_turbo.ijg",
+            "App/third-party/pdfium/licenses/libjpeg_turbo.md",
+            "App/third-party/pdfium/licenses/libopenjpeg.txt",
+            "App/third-party/pdfium/licenses/libyuv.txt",
+            "App/third-party/pdfium/licenses/llvm-libc.txt",
+            "App/third-party/pdfium/licenses/pdfium.txt",
+            "App/third-party/pdfium/licenses/rust-library.html",
+            "App/third-party/pdfium/licenses/simdutf.txt",
+            "App/third-party/pdfium/licenses/zlib.txt"
+          ],
+          "obligation_class": "notice",
+          "redistributable": true,
+          "source_archive": {
+            "type": "upstream_pin",
+            "url": "https://github.com/bblanchon/pdfium-binaries/releases/download/chromium/8218/pdfium-win-x64.tgz",
+            "version": "8218",
+            "sha256": "b2618ee0062c49b784d42457f8ec9a7fa600f2068f3a3da29abed81966eae6ec"
+          }
+        }
+      },
+      "license_fingerprint": "d5693dd0b4393f55b6103ef90e1412d5e032281652bde154569ba1815db73045"
+    },
+    {
+      "id": "nuget-skiasharp",
+      "name": "SkiaSharp",
+      "normalized_name": "skiasharp",
+      "version": "3.119.4",
+      "license_summary": "MIT",
+      "license_expression": "MIT",
+      "linkage": "dynamic_library",
+      "source_kind": "dotnet-package",
+      "bundled": true,
+      "optional_runtime": false,
+      "provider": "Microsoft",
+      "artifact_sha256": "53NOSUZ1Us+91Sm0uCkIivh/k7jOowRErZT2sIWwPFN9mLUvdxnE6rS4sWo4255+Rd2MWUSF+j0NMZHD6Cke+Q==",
+      "artifact_path": "",
+      "obligation_class": "permissive",
+      "redistributable": true,
+      "source_reference": {
+        "type": "upstream_pin",
+        "url": "https://go.microsoft.com/fwlink/?linkid=868515",
+        "version": "3.119.4",
+        "commit": "f568ac94dd768ef9a2f593537cfde2dd0d348ef5"
+      },
+      "legal_documents": [
+        {
+          "sha256": "4319f2fc2c635aa1d97672ec2ea84a93bc99ea4e9d4cfbeccd046be0a90c2415",
+          "display_name": "LICENSE.txt",
+          "source_path": "nuget/SkiaSharp/3.119.4/LICENSE.txt",
+          "raw_size": 1129
+        }
+      ],
+      "metadata": {
+        "deps": [
+          "App/AudionPrintTools.deps.json"
+        ],
+        "runtime_pack": false,
+        "copyright": "© Microsoft Corporation. All rights reserved.",
+        "nuget": "https://www.nuget.org/packages/SkiaSharp/3.119.4"
+      },
+      "license_fingerprint": "ab1d09c6dea450e119224906b2cab940374ba002e3396dd42bf08a2ce4971dbd"
+    },
+    {
+      "id": "nuget-skiasharp.nativeassets.win32",
+      "name": "SkiaSharp.NativeAssets.Win32",
+      "normalized_name": "skiasharp-nativeassets-win32",
+      "version": "3.119.4",
+      "license_summary": "MIT",
+      "license_expression": "MIT",
+      "linkage": "dynamic_library",
+      "source_kind": "dotnet-package",
+      "bundled": true,
+      "optional_runtime": false,
+      "provider": "Microsoft",
+      "artifact_sha256": "XOpbx/4CReO2wYsq2s6rbvdauc6dntG4Zv499sHGTJ87bwZaFXszFkwql3+FIZMc8kUPeaj3Mx2ezIJmo8a1Kg==",
+      "artifact_path": "",
+      "obligation_class": "permissive",
+      "redistributable": true,
+      "source_reference": {
+        "type": "upstream_pin",
+        "url": "https://go.microsoft.com/fwlink/?linkid=868515",
+        "version": "3.119.4",
+        "commit": "f568ac94dd768ef9a2f593537cfde2dd0d348ef5"
+      },
+      "legal_documents": [
+        {
+          "sha256": "4319f2fc2c635aa1d97672ec2ea84a93bc99ea4e9d4cfbeccd046be0a90c2415",
+          "display_name": "LICENSE.txt",
+          "source_path": "nuget/SkiaSharp.NativeAssets.Win32/3.119.4/LICENSE.txt",
+          "raw_size": 1129
+        },
+        {
+          "sha256": "eb2375b37d758843f0fab75b96f3bdf9f5c98e433b1869af903dfe00f460c873",
+          "display_name": "THIRD-PARTY-NOTICES.txt",
+          "source_path": "nuget/SkiaSharp.NativeAssets.Win32/3.119.4/THIRD-PARTY-NOTICES.txt",
+          "raw_size": 139775
+        }
+      ],
+      "metadata": {
+        "deps": [
+          "App/AudionPrintTools.deps.json"
+        ],
+        "runtime_pack": false,
+        "copyright": "© Microsoft Corporation. All rights reserved.",
+        "nuget": "https://www.nuget.org/packages/SkiaSharp.NativeAssets.Win32/3.119.4"
+      },
+      "license_fingerprint": "ca58f3b824b2f68539c75c8e3f10b62f923c8d50b27afa178d269bf0bea57f78"
+    },
+    {
+      "id": "nuget-system.security.cryptography.protecteddata",
+      "name": "System.Security.Cryptography.ProtectedData",
+      "normalized_name": "system-security-cryptography-protecteddata",
+      "version": "10.0.5",
+      "license_summary": "MIT",
+      "license_expression": "MIT",
+      "linkage": "dynamic_library",
+      "source_kind": "dotnet-package",
+      "bundled": true,
+      "optional_runtime": false,
+      "provider": "Microsoft",
+      "artifact_sha256": "kxR4O/8o32eNN3m4qbLe3UifYqeyEpallCyVAsLvL5ZFJVyT3JCb+9du/WHfC09VyJh1Q+p/Gd4+AwM7Rz4acg==",
+      "artifact_path": "",
+      "obligation_class": "permissive",
+      "redistributable": true,
+      "source_reference": {
+        "type": "upstream_pin",
+        "url": "https://github.com/dotnet/dotnet",
+        "version": "10.0.5",
+        "commit": "a612c2a1056fe3265387ae3ff7c94eba1505caf9"
+      },
+      "legal_documents": [
+        {
+          "sha256": "c6926930d0181fa515076603e1305461b1bce5275a8b35337d75d2eef3acad4a",
+          "display_name": "THIRD-PARTY-NOTICES.TXT",
+          "source_path": "nuget/System.Security.Cryptography.ProtectedData/10.0.5/THIRD-PARTY-NOTICES.TXT",
+          "raw_size": 78041
+        }
+      ],
+      "metadata": {
+        "deps": [
+          "App/AudionPrintTools.deps.json"
+        ],
+        "runtime_pack": false,
+        "copyright": "© Microsoft Corporation. All rights reserved.",
+        "nuget": "https://www.nuget.org/packages/System.Security.Cryptography.ProtectedData/10.0.5"
+      },
+      "license_fingerprint": "6137c2d1f7e5fbe0d02f5e5fc2ef3213caa3aeb5c98244d76b5361e65b155d1c"
+    },
+    {
+      "id": "nuget-tmds.dbus.protocol",
+      "name": "Tmds.DBus.Protocol",
+      "normalized_name": "tmds-dbus-protocol",
+      "version": "0.94.1",
+      "license_summary": "MIT",
+      "license_expression": "MIT",
+      "linkage": "dynamic_library",
+      "source_kind": "dotnet-package",
+      "bundled": true,
+      "optional_runtime": false,
+      "provider": "Tom Deseyn",
+      "artifact_sha256": "11YMr7FnAbL83bQmVxlhbIKHvSLxjO81D12Ej0QMSGXMDTxNA9MTOa4MQxx43nv5el/efuPHwzyrj6a5ha2gug==",
+      "artifact_path": "",
+      "obligation_class": "permissive",
+      "redistributable": true,
+      "source_reference": {
+        "type": "upstream_pin",
+        "url": "https://github.com/tmds/Tmds.DBus.git",
+        "version": "0.94.1",
+        "commit": "b4a7fed0b878f74cb54f7cca84d2889af4e596ba"
+      },
+      "legal_documents": [
+        {
+          "sha256": "db2c46998b8b762dfa0b0f4bee00fcd5dfb6622b2729e3ffac583bd7f50d8047",
+          "display_name": "LICENSE (MIT, as named by the package)",
+          "source_path": "nuget/Tmds.DBus.Protocol/0.94.1/Tmds.DBus.Protocol.nuspec",
+          "raw_size": 1275
+        }
+      ],
+      "metadata": {
+        "deps": [
+          "App/AudionPrintTools.deps.json"
+        ],
+        "runtime_pack": false,
+        "copyright": "Tom Deseyn",
+        "nuget": "https://www.nuget.org/packages/Tmds.DBus.Protocol/0.94.1"
+      },
+      "license_fingerprint": "887064ffb3bd7f79d9979853f251893dbd5a9060a7ccbf0648058b36ba3b0d78"
+    }
+  ]
+}

@@ -1,0 +1,336 @@
+[
+  {
+    "name": "Audion launcher",
+    "version": "bundled",
+    "license": "Audion own code",
+    "source": "audion-first-party",
+    "license_files": [
+      "licenses/THIRD_PARTY_NOTICES.txt"
+    ],
+    "license_fingerprint": "3d34b48b986e72171636407e8241394892758ca2f4b323dd5023b828569cea85",
+    "legal_document_hashes": [
+      "f9aa24d322c0d39ff478dbcd0b3df9fa5514a44419e33fde66421029ec02a985"
+    ]
+  },
+  {
+    "name": "Avalonia",
+    "version": "12.1.4",
+    "license": "MIT",
+    "source": "dotnet-package",
+    "license_files": [
+      "licenses/THIRD_PARTY_NOTICES.txt"
+    ],
+    "license_fingerprint": "d7d2a4e8aa6da19c99514ad28abbf6ecd48d5aeb6c141007aa7b3dc4d2ec3292",
+    "legal_document_hashes": [
+      "17d462d275b1834addfd4cc5d3a5394841b4aac745065fd99270a3a97d12bcf7"
+    ]
+  },
+  {
+    "name": "Avalonia.Angle.Windows.Natives",
+    "version": "2.1.27548.20260419",
+    "license": "BSD-3-Clause",
+    "source": "dotnet-package",
+    "license_files": [
+      "licenses/THIRD_PARTY_NOTICES.txt"
+    ],
+    "license_fingerprint": "8efc9089ce08fb495edaaab34a9abd4c207c647bcf659c8cbc45629f893c3aa0",
+    "legal_document_hashes": [
+      "bf4da21bd20bcfb5b60b7ecc67fa864a79be049e21d6178076887f178dd6c71a"
+    ]
+  },
+  {
+    "name": "Avalonia.Desktop",
+    "version": "12.1.4",
+    "license": "MIT",
+    "source": "dotnet-package",
+    "license_files": [
+      "licenses/THIRD_PARTY_NOTICES.txt"
+    ],
+    "license_fingerprint": "67918349d1ee949992bcbdf55598531cf08bb5139d2849421b07e67ba2c8932b",
+    "legal_document_hashes": [
+      "17d462d275b1834addfd4cc5d3a5394841b4aac745065fd99270a3a97d12bcf7"
+    ]
+  },
+  {
+    "name": "Avalonia.Fonts.Inter",
+    "version": "12.1.4",
+    "license": "MIT",
+    "source": "dotnet-package",
+    "license_files": [
+      "licenses/THIRD_PARTY_NOTICES.txt"
+    ],
+    "license_fingerprint": "3862838fafd10968472ffc9ffc12fe39a066db10ba3f80e9362736e06f1a4697",
+    "legal_document_hashes": [
+      "17d462d275b1834addfd4cc5d3a5394841b4aac745065fd99270a3a97d12bcf7"
+    ]
+  },
+  {
+    "name": "Avalonia.FreeDesktop",
+    "version": "12.1.4",
+    "license": "MIT",
+    "source": "dotnet-package",
+    "license_files": [
+      "licenses/THIRD_PARTY_NOTICES.txt"
+    ],
+    "license_fingerprint": "650893d49ccfa5497567cc041b432a18d4458ba012752bd617e513b9ddde2d5e",
+    "legal_document_hashes": [
+      "17d462d275b1834addfd4cc5d3a5394841b4aac745065fd99270a3a97d12bcf7"
+    ]
+  },
+  {
+    "name": "Avalonia.FreeDesktop.AtSpi",
+    "version": "12.1.4",
+    "license": "MIT",
+    "source": "dotnet-package",
+    "license_files": [
+      "licenses/THIRD_PARTY_NOTICES.txt"
+    ],
+    "license_fingerprint": "6c039d32954613d34a330bfdfd1b8bc1732349b99bb182e2717159604327a75f",
+    "legal_document_hashes": [
+      "17d462d275b1834addfd4cc5d3a5394841b4aac745065fd99270a3a97d12bcf7"
+    ]
+  },
+  {
+    "name": "Avalonia.HarfBuzz",
+    "version": "12.1.4",
+    "license": "MIT",
+    "source": "dotnet-package",
+    "license_files": [
+      "licenses/THIRD_PARTY_NOTICES.txt"
+    ],
+    "license_fingerprint": "f84492a2f69bafbadf04e9980b912ab918fe21be539bc5f131a178a4e7982f92",
+    "legal_document_hashes": [
+      "17d462d275b1834addfd4cc5d3a5394841b4aac745065fd99270a3a97d12bcf7"
+    ]
+  },
+  {
+    "name": "Avalonia.Native",
+    "version": "12.1.4",
+    "license": "MIT",
+    "source": "dotnet-package",
+    "license_files": [
+      "licenses/THIRD_PARTY_NOTICES.txt"
+    ],
+    "license_fingerprint": "536042aa3760c3901789bf6634cef44fdf701e2bd1fdd6f8b7f6de4ef931ecac",
+    "legal_document_hashes": [
+      "17d462d275b1834addfd4cc5d3a5394841b4aac745065fd99270a3a97d12bcf7"
+    ]
+  },
+  {
+    "name": "Avalonia.Remote.Protocol",
+    "version": "12.1.4",
+    "license": "MIT",
+    "source": "dotnet-package",
+    "license_files": [
+      "licenses/THIRD_PARTY_NOTICES.txt"
+    ],
+    "license_fingerprint": "5dd00cd52942a23188249bea543f2ccca72d112ff52f5e4e7e3b53e257ce585e",
+    "legal_document_hashes": [
+      "17d462d275b1834addfd4cc5d3a5394841b4aac745065fd99270a3a97d12bcf7"
+    ]
+  },
+  {
+    "name": "Avalonia.Skia",
+    "version": "12.1.4",
+    "license": "MIT",
+    "source": "dotnet-package",
+    "license_files": [
+      "licenses/THIRD_PARTY_NOTICES.txt"
+    ],
+    "license_fingerprint": "3dc25cc6a9f3f537c977ea25996db41a48dd261a85abe9423a88becbe5d80930",
+    "legal_document_hashes": [
+      "17d462d275b1834addfd4cc5d3a5394841b4aac745065fd99270a3a97d12bcf7"
+    ]
+  },
+  {
+    "name": "Avalonia.Themes.Fluent",
+    "version": "12.1.4",
+    "license": "MIT",
+    "source": "dotnet-package",
+    "license_files": [
+      "licenses/THIRD_PARTY_NOTICES.txt"
+    ],
+    "license_fingerprint": "920cd4a6f6a05fe44462cf6631618af1aa45e12026bf7554c553fa7d9edc9c7e",
+    "legal_document_hashes": [
+      "17d462d275b1834addfd4cc5d3a5394841b4aac745065fd99270a3a97d12bcf7"
+    ]
+  },
+  {
+    "name": "Avalonia.Win32",
+    "version": "12.1.4",
+    "license": "MIT",
+    "source": "dotnet-package",
+    "license_files": [
+      "licenses/THIRD_PARTY_NOTICES.txt"
+    ],
+    "license_fingerprint": "323932cd985214f62281490dc30ef19bea14e1e98894d26b3968e078a7c0650e",
+    "legal_document_hashes": [
+      "17d462d275b1834addfd4cc5d3a5394841b4aac745065fd99270a3a97d12bcf7"
+    ]
+  },
+  {
+    "name": "Avalonia.X11",
+    "version": "12.1.4",
+    "license": "MIT",
+    "source": "dotnet-package",
+    "license_files": [
+      "licenses/THIRD_PARTY_NOTICES.txt"
+    ],
+    "license_fingerprint": "bd3a54bd779e630d1dbc2007f1329f9de8a516726e5cb88480df65d7c7782ece",
+    "legal_document_hashes": [
+      "17d462d275b1834addfd4cc5d3a5394841b4aac745065fd99270a3a97d12bcf7"
+    ]
+  },
+  {
+    "name": "Hairline Icons",
+    "version": "0.1.0",
+    "license": "MIT",
+    "source": "embedded-asset",
+    "license_files": [
+      "licenses/THIRD_PARTY_NOTICES.txt"
+    ],
+    "license_fingerprint": "ed411e6118b5ffcc90de70e000d6d7b9b159fc3676f8a518faa1b0536be7577c",
+    "legal_document_hashes": [
+      "bd8bffdd06c79e85eb3f268c44709f78dad3f4750c4a08257d650fe1262697c5"
+    ]
+  },
+  {
+    "name": "HarfBuzzSharp",
+    "version": "8.3.1.3",
+    "license": "MIT",
+    "source": "dotnet-package",
+    "license_files": [
+      "licenses/THIRD_PARTY_NOTICES.txt"
+    ],
+    "license_fingerprint": "fa3328f27a3f7eb4f12a67b64f31796df33e89cd66794f3c30b3a52dda555ea0",
+    "legal_document_hashes": [
+      "4319f2fc2c635aa1d97672ec2ea84a93bc99ea4e9d4cfbeccd046be0a90c2415"
+    ]
+  },
+  {
+    "name": "HarfBuzzSharp.NativeAssets.Win32",
+    "version": "8.3.1.3",
+    "license": "MIT",
+    "source": "dotnet-package",
+    "license_files": [
+      "licenses/THIRD_PARTY_NOTICES.txt"
+    ],
+    "license_fingerprint": "ad04de6c2bcffa6779dbb2110f68eefd282abaeb660ca28dcc16869e11c96c84",
+    "legal_document_hashes": [
+      "4319f2fc2c635aa1d97672ec2ea84a93bc99ea4e9d4cfbeccd046be0a90c2415",
+      "eb2375b37d758843f0fab75b96f3bdf9f5c98e433b1869af903dfe00f460c873"
+    ]
+  },
+  {
+    "name": "Inter",
+    "version": "3.019",
+    "license": "OFL-1.1",
+    "source": "embedded-asset",
+    "license_files": [
+      "licenses/THIRD_PARTY_NOTICES.txt"
+    ],
+    "license_fingerprint": "64c6abff57f3c23b88e6b7a326ae5cfa1147609bc47ee7d1f8250a693ee96b3c",
+    "legal_document_hashes": [
+      "5cfd4b1a4302f0828b4d2756b7927f37008767a0f1ec2c30f1238cbc9c43fdea"
+    ]
+  },
+  {
+    "name": "MicroCom.Runtime",
+    "version": "0.11.6",
+    "license": "MIT",
+    "source": "dotnet-package",
+    "license_files": [
+      "licenses/THIRD_PARTY_NOTICES.txt"
+    ],
+    "license_fingerprint": "df69c0b431654a22898dfb4920de038f05d29c465b3b5b680b909fdf3ab4440f",
+    "legal_document_hashes": [
+      "b55cda818ffa577849a592cdb09dd7efe3a369690cd90d4639439e79ae9170a2"
+    ]
+  },
+  {
+    "name": "PDFium (bblanchon win-x64)",
+    "version": "8218",
+    "license": "BSD-3-Clause (PDFium), MIT (packaging) and bundled third-party notices",
+    "source": "native-library",
+    "license_files": [
+      "licenses/THIRD_PARTY_NOTICES.txt"
+    ],
+    "license_fingerprint": "d5693dd0b4393f55b6103ef90e1412d5e032281652bde154569ba1815db73045",
+    "legal_document_hashes": [
+      "2935ca50d86084237a0a7910914c0b1609b2d102dd3dd21ef006b6c3d0326fb2",
+      "2b2cc1180c7e6988328ad2033b04b80117419db9c4c584918bbb3cfec7e9364f",
+      "34cb75d73943f10a7f9a3b0e3e7bf8ef271065eedcb0d47481e7c831b637aeae",
+      "3d180008e36922a4e8daec11c34c7af264fed5962d07924aea928c38e8663c94",
+      "50e6751797c50dedd75ef1b8a0d9e42f5f8472e9fbce91f34718e9f97b0c780a",
+      "70521512ff342bebb9e22d1b26a237519a1e88b8e969f375e57e5164aaa8c2e8",
+      "7312b68c5b25e9bf2b828706fb4e29588f22705112f411fd42e1f7d84c3d139a",
+      "75815e3bf6484201a3c3d17a1bbf10f2e8e3237f84df10a2357ea896db2a81d6",
+      "930a704da82f21cdffad86aefc7034c18abdd0be140e3f519fa57dfa529fb44a",
+      "961eacd9633fff6d051db7208b755e9210e30efac7adec3e6a6d52798f0ccf0e",
+      "96f5b328adbb78eeaaec6980d73fd558cb1e4d62560ed615646bc3cf5e532430",
+      "ba26c1263131696b86c10496b5066b918a20b7161822a80c274d0080105f6c93",
+      "ba8f810f2455c2f08e2d56bb49b72f37fcf68f1f4fade38977cfd7372050ad64",
+      "c110d3ea2ad77467ce0dcff7d3337e6c8be8049a5103f4b9bd5fd911a77972e5",
+      "c5ab0890a737c2dfa7ba675036554f6d17741d98629b0c2a145354d00617e6b2",
+      "c9bff75738922193e67fa726fa225535870d2aa1059f91452c411736284ad566",
+      "e31299d4b9e58d3810cc63f4fc60e9390462112a6f6649f21a2ada6b2b999d7e",
+      "e55522d81edc687a341a4411e0776e54ca654e90147f354a90458aaced4116af",
+      "e562f3f974ced7e69dd1db77b820b36bcf8f30377f1aa105723fba449c53c4e6",
+      "ebcd9bbf783a73d05c53ba4d586b8d5813dcdf3bbec50265860ccc885e606f47",
+      "fc8dbc04e03ad4efc08a647ffe7f995b811a95bc04c0e85a56d5277c6593fa5f"
+    ]
+  },
+  {
+    "name": "SkiaSharp",
+    "version": "3.119.4",
+    "license": "MIT",
+    "source": "dotnet-package",
+    "license_files": [
+      "licenses/THIRD_PARTY_NOTICES.txt"
+    ],
+    "license_fingerprint": "ab1d09c6dea450e119224906b2cab940374ba002e3396dd42bf08a2ce4971dbd",
+    "legal_document_hashes": [
+      "4319f2fc2c635aa1d97672ec2ea84a93bc99ea4e9d4cfbeccd046be0a90c2415"
+    ]
+  },
+  {
+    "name": "SkiaSharp.NativeAssets.Win32",
+    "version": "3.119.4",
+    "license": "MIT",
+    "source": "dotnet-package",
+    "license_files": [
+      "licenses/THIRD_PARTY_NOTICES.txt"
+    ],
+    "license_fingerprint": "ca58f3b824b2f68539c75c8e3f10b62f923c8d50b27afa178d269bf0bea57f78",
+    "legal_document_hashes": [
+      "4319f2fc2c635aa1d97672ec2ea84a93bc99ea4e9d4cfbeccd046be0a90c2415",
+      "eb2375b37d758843f0fab75b96f3bdf9f5c98e433b1869af903dfe00f460c873"
+    ]
+  },
+  {
+    "name": "System.Security.Cryptography.ProtectedData",
+    "version": "10.0.5",
+    "license": "MIT",
+    "source": "dotnet-package",
+    "license_files": [
+      "licenses/THIRD_PARTY_NOTICES.txt"
+    ],
+    "license_fingerprint": "6137c2d1f7e5fbe0d02f5e5fc2ef3213caa3aeb5c98244d76b5361e65b155d1c",
+    "legal_document_hashes": [
+      "c6926930d0181fa515076603e1305461b1bce5275a8b35337d75d2eef3acad4a"
+    ]
+  },
+  {
+    "name": "Tmds.DBus.Protocol",
+    "version": "0.94.1",
+    "license": "MIT",
+    "source": "dotnet-package",
+    "license_files": [
+      "licenses/THIRD_PARTY_NOTICES.txt"
+    ],
+    "license_fingerprint": "887064ffb3bd7f79d9979853f251893dbd5a9060a7ccbf0648058b36ba3b0d78",
+    "legal_document_hashes": [
+      "db2c46998b8b762dfa0b0f4bee00fcd5dfb6622b2729e3ffac583bd7f50d8047"
+    ]
+  }
+]

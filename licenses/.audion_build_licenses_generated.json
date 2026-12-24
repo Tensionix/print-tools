@@ -1,0 +1,14 @@
+{
+  "schema": "audion.build_licenses.generated_marker.v1",
+  "generated_utc": "2026-12-24T14:28:49Z",
+  "run_id": "20261224T142849Z_audion-print-tools_a17f4476",
+  "managed_files": [
+    "THIRD_PARTY_NOTICES.txt",
+    "SOURCE_CODE_AVAILABILITY.txt",
+    "COMPONENTS.json",
+    "_records.json",
+    "LICENSE_SCAN_REPORT.md",
+    "LICENSE_PACK_MANIFEST.json",
+    ".audion_build_licenses_generated.json"
+  ]
+}
