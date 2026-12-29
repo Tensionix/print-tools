@@ -1,7 +1,7 @@
 # Audion Build Licenses Scan Report
 
 - Project: **Audion Print Tools** (`audion-print-tools`)
-- Run: `20261224T142849Z_audion-print-tools_a17f4476`
+- Run: `20261229T071231Z_audion-print-tools_bc3656a0`
 - Scan root (from the project root): `.`
 - Output (from the project root): `licenses`
 - Status: **PASS**
@@ -31,10 +31,10 @@ No issues detected.
 | Avalonia.Themes.Fluent | `UNCHANGED` | 12.1.4 | 12.1.4 |
 | Avalonia.Win32 | `UNCHANGED` | 12.1.4 | 12.1.4 |
 | Avalonia.X11 | `UNCHANGED` | 12.1.4 | 12.1.4 |
-| Hairline Icons | `UNCHANGED` | 0.1.0 | 0.1.0 |
 | HarfBuzzSharp | `UNCHANGED` | 8.3.1.3 | 8.3.1.3 |
 | HarfBuzzSharp.NativeAssets.Win32 | `UNCHANGED` | 8.3.1.3 | 8.3.1.3 |
 | Inter | `UNCHANGED` | 3.019 | 3.019 |
+| Little CMS (MSYS2 UCRT64 core) | `UNCHANGED` | 2.20 | 2.20 |
 | MicroCom.Runtime | `UNCHANGED` | 0.11.6 | 0.11.6 |
 | PDFium (bblanchon win-x64) | `UNCHANGED` | 8218 | 8218 |
 | SkiaSharp | `UNCHANGED` | 3.119.4 | 3.119.4 |

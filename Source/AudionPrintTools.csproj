@@ -1,0 +1,54 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>false</SelfContained>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <VersionFile>$(MSBuildProjectDirectory)\..\config\version.json</VersionFile>
+    <Version>$([System.Text.RegularExpressions.Regex]::Match($([System.IO.File]::ReadAllText('$(VersionFile)')), '"version"\s*:\s*"([^"]+)"').Groups[1].Value)</Version>
+    <ApplicationIcon>Icons\v4\app.ico</ApplicationIcon>
+    <Product>Audion Print Tools</Product>
+    <PackageLicenseExpression>Apache-2.0</PackageLicenseExpression>
+    <AssemblyTitle>Audion Print Tools</AssemblyTitle>
+    <SatelliteResourceLanguages>en;ru</SatelliteResourceLanguages>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)' == 'Release'">
+    <DebugType>none</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+  </PropertyGroup>
+  <!-- NuGet packages can classify native symbols as runtime libraries. Filter them
+       before both the dependency manifest and the publish list are generated. -->
+  <Target Name="ExcludeReleaseSymbols" AfterTargets="ResolvePackageAssets" Condition="'$(Configuration)' == 'Release'">
+    <ItemGroup>
+      <NativeCopyLocalItems Remove="@(NativeCopyLocalItems)" Condition="'%(NativeCopyLocalItems.Extension)' == '.pdb'" />
+      <RuntimeTargetsCopyLocalItems Remove="@(RuntimeTargetsCopyLocalItems)" Condition="'%(RuntimeTargetsCopyLocalItems.Extension)' == '.pdb'" />
+    </ItemGroup>
+  </Target>
+  <ItemGroup>
+    <PackageReference Include="Avalonia.Desktop" Version="12.1.4" />
+    <Compile Include="../tests/MapStripChecks.cs" />
+    <Compile Include="../tests/DocumentChecks.cs" />
+    <Compile Include="../tests/ColourChecks.cs" />
+    <Compile Include="../tests/OfficeOutputChecks.cs" />
+    <Compile Include="../tests/AutomationChecks.cs" />
+    <Compile Include="../tests/CatalogChecks.cs" />
+    <PackageReference Include="Avalonia.Themes.Fluent" Version="12.1.4" />
+    <PackageReference Include="Avalonia.Fonts.Inter" Version="12.1.4" />
+    <PackageReference Include="System.Security.Cryptography.ProtectedData" Version="10.0.5" />
+    <EmbeddedResource Include="PrinterCatalog.ps1" LogicalName="PrinterCatalog.ps1" />
+    <EmbeddedResource Include="PresentationPdf.ps1" LogicalName="PresentationPdf.ps1" />
+    <EmbeddedResource Include="MapInfoA1.ps1" LogicalName="MapInfoA1.ps1" />
+    <EmbeddedResource Include="../Skill/print-panel.html" LogicalName="print-panel.html" />
+    <EmbeddedResource Include="icons.json" LogicalName="icons.json" />
+    <EmbeddedResource Include="Icons\v4\app.ico" LogicalName="app.ico" />
+    <None Update="ThirdParty/LittleCMS/liblcms2-2.dll" TargetPath="liblcms2-2.dll" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="ThirdParty/LittleCMS/LICENSE" TargetPath="third-party/lcms2/LICENSE" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../NOTICE" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../LICENSE" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../runtime/pdfium/bin/pdfium.dll" Link="pdfium.dll" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../runtime/pdfium/LICENSE" Link="third-party/pdfium/LICENSE" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../runtime/pdfium/licenses/**/*" LinkBase="third-party/pdfium/licenses" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

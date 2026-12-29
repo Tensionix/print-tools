@@ -1,0 +1,3 @@
+Audion Print Tools · v4
+Mirror only the printed map horizontally from v3. The river begins on the upper left and exits on the lower right. Keep the white sheet, green banks, accents and plotter housing unchanged.
+Native vector: app.svg. Run node export.cjs with sharp and pngjs for app.png, app.ico, preview.png and validation.json. Build.cmd embeds app.ico in both executables.

@@ -1,0 +1,3 @@
+Audion Print Tools · v3
+Retain v2 frame and plotter. Center a broad S-bend on the sheet, flare both ends of the river and enlarge the green areas on both banks. No orange on the print.
+Native vector artwork: app.svg. Run node export.cjs with sharp and pngjs to regenerate app.png, app.ico, preview.png and validation.json. Build.cmd embeds the prebuilt icon in both executables.

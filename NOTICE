@@ -1,13 +1,32 @@
 Audion Print Tools
-Copyright 2026 Audion
 
-This product is licensed under the Apache License, Version 2.0.
-A copy of the License is provided in "LICENSE".
+Original Audion Print Tools source code is licensed under the Apache
+License, Version 2.0 (SPDX-License-Identifier: Apache-2.0). See LICENSE.
+This license does not grant rights to the Audion name or logo beyond
+the uses described in section 6. Third-party materials retain their own
+licenses and notices.
 
-This product includes software developed by Audion.
-"Audion" and the Audion mark identify the author of this project and are
-not licensed for use as a name or brand of derivative works.
+PDFium for Windows x64, Chromium 8218, packaged by Benoit Blanchon.
+See third-party/pdfium/LICENSE and third-party/pdfium/licenses in App.
+This software is based in part on the work of the Independent JPEG Group.
+Portions of this software are copyright (c) 2006 The FreeType Project
+(www.freetype.org). All rights reserved.
+This software is based in part on the work of the FreeType Team.
 
-Third-party components shipped with this product keep their own licences.
-The full list, with the notices those licences require, is in the "licenses"
-folder next to the program.
+Little CMS 2.20, MSYS2 UCRT64, core library only (MIT).
+See third-party/lcms2/LICENSE in App. No fast_float plugin or ICC files are included.
+https://packages.msys2.org/packages/mingw-w64-ucrt-x86_64-lcms2
+Archive mingw-w64-ucrt-x86_64-lcms2-2.20-1-any.pkg.tar.zst
+SHA256 4e1d12047e72c63832f2b50c2fc87c7ec9d2e5a8bd40ce6e820ccbeedf2e7b8f
+
+Hairline Icons · Outline · 0.1.0
+
+MIT License
+
+Copyright (c) 2026 Hairline UI
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.

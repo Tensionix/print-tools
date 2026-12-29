@@ -182,19 +182,6 @@
     ]
   },
   {
-    "name": "Hairline Icons",
-    "version": "0.1.0",
-    "license": "MIT",
-    "source": "embedded-asset",
-    "license_files": [
-      "licenses/THIRD_PARTY_NOTICES.txt"
-    ],
-    "license_fingerprint": "ed411e6118b5ffcc90de70e000d6d7b9b159fc3676f8a518faa1b0536be7577c",
-    "legal_document_hashes": [
-      "bd8bffdd06c79e85eb3f268c44709f78dad3f4750c4a08257d650fe1262697c5"
-    ]
-  },
-  {
     "name": "HarfBuzzSharp",
     "version": "8.3.1.3",
     "license": "MIT",
@@ -232,6 +219,19 @@
     "license_fingerprint": "64c6abff57f3c23b88e6b7a326ae5cfa1147609bc47ee7d1f8250a693ee96b3c",
     "legal_document_hashes": [
       "5cfd4b1a4302f0828b4d2756b7927f37008767a0f1ec2c30f1238cbc9c43fdea"
+    ]
+  },
+  {
+    "name": "Little CMS (MSYS2 UCRT64 core)",
+    "version": "2.20",
+    "license": "MIT",
+    "source": "native-library",
+    "license_files": [
+      "licenses/THIRD_PARTY_NOTICES.txt"
+    ],
+    "license_fingerprint": "9532f189713da327c0681c00dab5cfc7e32c9e58d114c13d086573705e91c8cd",
+    "legal_document_hashes": [
+      "74fe8934cee0e63e8368d4a6b3a703b603e753a62b75b75273572e98a57ebf75"
     ]
   },
   {

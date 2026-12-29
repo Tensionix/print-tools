@@ -1,7 +1,7 @@
 {
   "schema": "audion.build_licenses.components.v1",
   "project_license": "Apache-2.0",
-  "generated_utc": "2026-12-24T14:28:49Z",
+  "generated_utc": "2026-12-29T07:12:32Z",
   "project_id": "audion-print-tools",
   "project_name": "Audion Print Tools",
   "scan_root": ".",
@@ -18,7 +18,7 @@
       "bundled": true,
       "optional_runtime": false,
       "provider": "",
-      "artifact_sha256": "fc8d1e23e2813b1c93afa767b5d37989899d892382b699b4b35aec91f3baf24f",
+      "artifact_sha256": "f5994a25cac0a131145484185022294fa21050f9d3522e5a2e068940d159c945",
       "artifact_path": "Start.exe",
       "obligation_class": "permissive",
       "redistributable": true,
@@ -570,43 +570,6 @@
       "license_fingerprint": "bd3a54bd779e630d1dbc2007f1329f9de8a516726e5cb88480df65d7c7782ece"
     },
     {
-      "id": "embedded-hairline",
-      "name": "Hairline Icons",
-      "normalized_name": "hairline-icons",
-      "version": "0.1.0",
-      "license_summary": "MIT",
-      "license_expression": "MIT",
-      "linkage": "embedded_asset",
-      "source_kind": "embedded-asset",
-      "bundled": true,
-      "optional_runtime": false,
-      "provider": "Hairline UI",
-      "artifact_sha256": "",
-      "artifact_path": "",
-      "obligation_class": "notice",
-      "redistributable": true,
-      "source_reference": {
-        "type": "upstream",
-        "url": "https://hairlineui.com/icons",
-        "version": "0.1.0"
-      },
-      "legal_documents": [
-        {
-          "sha256": "bd8bffdd06c79e85eb3f268c44709f78dad3f4750c4a08257d650fe1262697c5",
-          "display_name": "Hairline Icons MIT License",
-          "source_path": "Hairline Icons 0.1.0 LICENSE",
-          "raw_size": 1068
-        }
-      ],
-      "metadata": {
-        "embedded_in": [
-          "Source/Ui.cs"
-        ],
-        "embedding": "Hairline Icons Outline 0.1.0 SVG paths in the embedded icon table."
-      },
-      "license_fingerprint": "ed411e6118b5ffcc90de70e000d6d7b9b159fc3676f8a518faa1b0536be7577c"
-    },
-    {
       "id": "nuget-harfbuzzsharp",
       "name": "HarfBuzzSharp",
       "normalized_name": "harfbuzzsharp",
@@ -729,6 +692,60 @@
         "linkage": "data"
       },
       "license_fingerprint": "64c6abff57f3c23b88e6b7a326ae5cfa1147609bc47ee7d1f8250a693ee96b3c"
+    },
+    {
+      "id": "little-cms-msys2-ucrt64-core",
+      "name": "Little CMS (MSYS2 UCRT64 core)",
+      "normalized_name": "little-cms-msys2-ucrt64-core",
+      "version": "2.20",
+      "license_summary": "MIT",
+      "license_expression": "MIT",
+      "linkage": "dynamic_library",
+      "source_kind": "native-library",
+      "bundled": true,
+      "optional_runtime": false,
+      "provider": "",
+      "artifact_sha256": "f6209b894617d64b03ad456658db839fa34ed49324e6ff606d3f316451f7b530",
+      "artifact_path": "App/liblcms2-2.dll",
+      "obligation_class": "permissive",
+      "redistributable": true,
+      "source_reference": {
+        "type": "upstream_pin",
+        "url": "https://repo.msys2.org/mingw/ucrt64/mingw-w64-ucrt-x86_64-lcms2-2.20-1-any.pkg.tar.zst",
+        "version": "2.20-1",
+        "sha256": "4e1d12047e72c63832f2b50c2fc87c7ec9d2e5a8bd40ce6e820ccbeedf2e7b8f"
+      },
+      "legal_documents": [
+        {
+          "sha256": "74fe8934cee0e63e8368d4a6b3a703b603e753a62b75b75273572e98a57ebf75",
+          "display_name": "LICENSE",
+          "source_path": "little-cms-msys2-ucrt64-core-2.20/LICENSE",
+          "raw_size": 1075
+        }
+      ],
+      "metadata": {
+        "manifest": {
+          "name": "Little CMS (MSYS2 UCRT64 core)",
+          "version": "2.20",
+          "license": "MIT",
+          "source": "native-library",
+          "whenPathExists": [
+            "App/liblcms2-2.dll"
+          ],
+          "releaseFiles": [
+            "App/third-party/lcms2/LICENSE"
+          ],
+          "obligation_class": "permissive",
+          "redistributable": true,
+          "source_archive": {
+            "type": "upstream_pin",
+            "url": "https://repo.msys2.org/mingw/ucrt64/mingw-w64-ucrt-x86_64-lcms2-2.20-1-any.pkg.tar.zst",
+            "version": "2.20-1",
+            "sha256": "4e1d12047e72c63832f2b50c2fc87c7ec9d2e5a8bd40ce6e820ccbeedf2e7b8f"
+          }
+        }
+      },
+      "license_fingerprint": "9532f189713da327c0681c00dab5cfc7e32c9e58d114c13d086573705e91c8cd"
     },
     {
       "id": "nuget-microcom.runtime",

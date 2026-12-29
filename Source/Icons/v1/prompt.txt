@@ -1,0 +1,4 @@
+Audion Print Tools · v1
+Draw a front-facing wide-format plotter with a printed map in the visual style of Audion Image Tools. Use a rounded dark navy tile, cyan-to-blue housing, copper and green accents, white map with a curved blue river. Transparent corners, no text or lettering.
+Native vector master: app.svg. Run node export.cjs with sharp and pngjs to rebuild app.png, app.ico, preview.png and validation.json.
+The application and Start.exe use the same icon. The regular build uses the prebuilt assets.

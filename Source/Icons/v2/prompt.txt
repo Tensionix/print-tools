@@ -1,0 +1,3 @@
+Audion Print Tools · v2
+Keep the plotter, colour palette, tile, proportions and paper of v1. Remove both orange shapes on the printed map only. Leave the two green areas and the blue river, and keep the copper band on the plotter.
+Vector master: app.svg. Run node export.cjs with sharp and pngjs to regenerate app.png, app.ico, preview.png and validation.json. Build.cmd embeds the prebuilt icon.

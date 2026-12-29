@@ -1,0 +1,257 @@
+<div id="apt-panel-id">
+  <style>
+    #apt-panel-id{font:14px/1.45 system-ui,sans-serif;color:var(--foreground,CanvasText);background:var(--background,Canvas);color-scheme:light dark;container-type:inline-size;--line:var(--border,rgba(128,128,128,.35));--muted:var(--muted-foreground,GrayText);padding:12px}
+    #apt-panel-id *{box-sizing:border-box;min-width:0;overflow-wrap:anywhere}
+    #apt-panel-id .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+    #apt-panel-id .bar{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+    #apt-panel-id .bar strong{margin-right:auto;font-size:16px}
+    #apt-panel-id label,#apt-panel-id details,#apt-panel-id section{display:block;margin-top:10px}
+    #apt-panel-id [hidden]{display:none!important}
+    #apt-panel-id small,#apt-panel-id .note{display:block;font-size:12px;color:var(--muted);margin-top:4px}
+    #apt-panel-id select,#apt-panel-id input,#apt-panel-id textarea{width:100%;display:block;margin-top:4px;font:inherit;min-height:36px;padding:6px 9px;background:transparent;color:inherit;border:1px solid var(--line);border-radius:8px}
+    #apt-panel-id option{background:Canvas;color:CanvasText}
+    #apt-panel-id textarea{resize:vertical;min-height:84px;overflow:auto}
+    #apt-panel-id summary{cursor:pointer;font-weight:600}
+    #apt-panel-id details,#apt-panel-id footer{border-top:1px solid var(--line);padding-top:10px;margin-top:14px}
+    #apt-panel-id button{cursor:pointer;padding:8px 14px;border-radius:9px;border:1px solid var(--line);font:inherit}
+    #apt-panel-id button.btn-primary{background:var(--primary,#176896);color:var(--primary-foreground,white)}
+    #apt-panel-id .device{border-bottom:1px solid var(--line);padding:8px 0}
+    @container(max-width:490px){#apt-panel-id .pair{grid-template-columns:minmax(0,1fr);gap:0}}
+  </style>
+  <div class="bar"><strong>Audion Print Tools</strong><span class="viz-badge">Без отправки на печать</span></div>
+  <label>Раздел<select class="form-select" data-role="tab"><option>Печать</option><option>Статистика</option><option>Очередь</option><option>Устройства</option></select></label>
+  <section data-role="job">
+    <div class="pair"><label>Устройство<select data-role="route"></select></label><label>Формат<select data-role="format"></select></label></div>
+    <div class="pair"><label>Профиль<select data-role="preset"></select></label><label>Экземпляры<input data-role="copies" type="number" min="1" max="50" value="1"></label></div>
+    <label>Файлы<textarea data-role="files" rows="3" placeholder="Вставь пути из Проводника по одному в строке"></textarea></label>
+    <details data-role="foldersBox"><summary>Добавить папки</summary><label>Папки без вложенных каталогов<textarea data-role="folders" rows="2"></textarea></label></details>
+    <div class="note" data-role="scope"></div>
+    <div data-role="fields"></div>
+  </section>
+  <section data-role="stats" hidden>
+    <div class="pair"><label>С даты<input type="date" data-role="from"></label><label>По дату включительно<input type="date" data-role="until"></label></div>
+    <p>Планы, подтверждённый расход и собственные отправки Print Tools с путями файлов выводятся отдельно.</p>
+  </section>
+  <section data-role="devices" hidden></section>
+  <footer>
+    <div class="bar"><button type="button" class="btn btn-primary" data-role="send">Передать на проверку</button><button type="button" class="btn" data-role="show">Показать JSON</button></div>
+    <p data-role="feedback" role="status"></p>
+    <textarea data-role="result" aria-label="Запрос для чата" readonly hidden rows="6"></textarea>
+    <small>Можно продолжить словами в чате в любой момент.</small>
+  </footer>
+</div>
+<script>
+(()=>{
+  const root=document.getElementById('apt-panel-id')
+  const data=/*AUDION_DATA*/null
+  const el=name=>root.querySelector('[data-role="'+name+'"]')
+  const make=(type,text)=>{const node=document.createElement(type);if(text!=null)node.textContent=text;return node}
+  const option=(box,value,label=value)=>box.add(new Option(label,value))
+  const routes=data.routes.filter(r=>!r.error)
+  for(const r of routes)for(const f of r.formats){
+    f.fields=f.fields.map(i=>data.shared[i])
+    if(f.disc)f.disc=f.disc.map(i=>data.shared[i])
+  }
+  if(!routes.length){root.textContent='Нет доступных маршрутов. Проверь устройства.';return}
+  routes.forEach(r=>option(el('route'),r.name,(r.target==='L'||r.target==='R'?r.target+' · ':'')+r.name))
+  data.formats.forEach(f=>option(el('format'),f.name))
+  const route=()=>routes[el('route').selectedIndex]
+  const fmt=()=>route().formats.find(f=>f.name===el('format').value)
+  const tab=()=>el('tab').selectedIndex
+  const lines=id=>el(id).value.split(/\r?\n/).map(p=>p.trim().replace(/^"|"$/g,'')).filter(Boolean)
+  let selected={},controls=new Map(),dirty=false,stock={}
+  const titles=['Параметры документа','Параметры устройства','Цвет и яркость']
+  const layout=[
+    ['mode','Масштаб',[['scale','100%'],['fit','Вписать в рулон']]],
+    ['fitWidth','Ширина печати, мм',[1050,900,595]],['rotation','Поворот',[['auto','Авто'],['0','0°'],['90','90°']]],
+    ['crew','Склейка',[['solo','В одиночку'],['pair','Вдвоём']]],
+    ['overlap','Нахлёст, мм',null],['edge','Боковой резерв, мм',null],['feed','Припуск подачи, мм',null],
+    ['replenish','Запас бумаги',[['false','Текущие рулоны'],['true','Разрешить замену']]]
+  ]
+  function rolls(box,r){
+    const section=make('details')
+    section.append(make('summary','Рулоны и остатки'))
+    section.append(make('small','Значения действуют только для расчёта. Пустой остаток означает, что запас неизвестен.'))
+    for(const roll of data.rolls){
+      if(['L','R'].includes(r.target)&&r.target!==roll.device)continue
+      if((roll.device==='L'?data.left:data.right)==='HP 7100 L'&&roll.width===595)continue
+      const id=roll.device+roll.width
+      const row=make('div');row.className='pair'
+      const update=(name,value)=>{stock[id]={...stock[id],[name]:value}}
+      const limit=data.rollLimits?.find(item=>item.device===roll.device&&item.width===roll.width)
+      const paper=make('select'),label=make('label',roll.device+' · '+roll.physicalWidth+' мм · печать '+(limit?.workingWidth??roll.width)+' мм')
+      if(limit)label.title='Две полосы встык до '+limit.pairMm+' мм по настройкам, без дополнительных полей. После перестановки рулона сверь замер.'
+      option(paper,'','Не использовать')
+      data.papers.forEach(p=>option(paper,p))
+      paper.value=stock[id]?.paper??(roll.enabled?roll.paper:'')
+      const m=make('input'),balance=make('label','Остаток, м')
+      m.placeholder='Неизвестно';m.inputMode='decimal'
+      m.value=stock[id]?.m??(roll.leftMm==null?'':roll.leftMm/1000);m.disabled=!paper.value
+      paper.oninput=()=>{m.disabled=!paper.value;update('paper',paper.value)}
+      m.oninput=()=>update('m',m.value)
+      label.append(paper);balance.append(m);row.append(label,balance);section.append(row)
+    }
+    box.append(section)
+  }
+  function fields(){
+    const item=fmt(),r=route(),box=el('fields')
+    const defaults=item.presetChoices?.find(p=>p.name===el('preset').value)?.values??{}
+    controls=new Map();box.replaceChildren()
+    const disc=item.disc && selected['Носитель']==='CD/DVD'
+    const desc=item.kind==='proof' && ['Word','Excel','PowerPoint'].includes(item.name)?'Проверка через настольный Office · печать подтверждается в программе':item.name==='Раскладка на рулоне'?(item.kind==='proof'?'Целые страницы · 100% · каждый комплект отдельно · временные форматы при проверке в программе':'Выбери один плоттер для раскладки'):item.kind==='layout'?'Расчёт раскладки WOR':disc||item.kind==='draft'?'Черновик для программы':'Проверка страниц и печатной области'
+    el('scope').textContent=desc+' · '+data.formats.find(f=>f.name===item.name).extensions.join(', ')+(r.warning?' · '+r.warning:'')
+    function field(target,key,title,choices,initial,tip,placeholder,redraw){
+      if(key==='Качество печати' && choices){
+        const paper=selected['Бумага']??defaults['Бумага']
+        const levels=paper==='Матовая фотобумага'?choices.filter(x=>x!=='Обычное'):choices
+        const label=make('label',title),slider=make('input'),caption=make('span')
+        slider.type='range';slider.min=0;slider.max=levels.length-1;slider.step=1
+        const index=levels.indexOf(selected[key]??defaults[key]??initial)
+        slider.value=index<0?levels.length-1:index
+        const update=()=>{caption.textContent=levels[+slider.value];slider.setAttribute('aria-valuetext',caption.textContent)}
+        update()
+        if(index<0)selected[key]=caption.textContent
+        slider.oninput=()=>{update();selected[key]=caption.textContent}
+        controls.set(key,{get value(){return caption.textContent}})
+        label.append(slider,caption);label.title=tip;target.append(label);return
+      }
+      const label=make('label',title),input=make(choices?'select':'input')
+      input.className=choices?'form-select':'form-control'
+      if(choices)choices.forEach(c=>Array.isArray(c)?option(input,c[0],c[1]):option(input,c,key==='Рулон'?(r.rollLabels?.[c]??c):key==='Тип бумаги'?(r.paper?.find(m=>m.choice===c)?.optionLabel??c):c))
+      else input.placeholder=placeholder||''
+      input.value=selected[key]??defaults[key]??initial
+      if(selected['Размещение']==='Брошюра' && ['Ориентация','Стороны'].includes(key)){
+        input.value=key==='Ориентация'?'Альбомная':'Дуплекс · короткий край'
+        input.disabled=true
+      }
+      input.oninput=()=>{selected[key]=input.value}
+      if(redraw)input.onchange=()=>{selected[key]=input.value;fields();save()}
+      controls.set(key,input);label.append(input)
+      if(tip)label.append(make('small',tip))
+      target.append(label)
+    }
+    if(item.kind==='layout'){
+      const grid=make('div');grid.className='pair';box.append(grid)
+      for(const [key,label,choices] of layout){
+        if(key==='fitWidth'&&selected.mode!=='fit'||key==='overlap'&&selected.mode==='fit')continue
+        field(grid,key,label,choices,data.layoutDefaults[key],'','',key==='mode')
+      }
+      rolls(box,r);return
+    }
+    const list=disc?item.disc:item.fields
+    for(const [index,group] of ['format','output','colour','quality'].entries()){
+      const rows=list.filter(f=>f.group===group&&(!f.when||f.equalsValue.split('|').includes(selected[f.when]??defaults[f.when]??list.find(v=>v.label===f.when)?.initial)))
+      if(!rows.length)continue
+      const details=make('details');details.append(make('summary',titles[index]??'Качество Kyocera'))
+      details.open=index===0||rows.some(f=>selected[f.label]!=null)
+      const grid=make('div');grid.className='pair'
+      for(const f of rows)field(grid,f.label,f.label,f.choices,f.initial,f.tip,f.placeholder,f.redraw)
+      details.append(grid);box.append(details)
+    }
+  }
+  function profiles(){
+    const r=route(),p=el('preset');p.replaceChildren();option(p,'','Настройки драйвера')
+    r.presets.forEach(n=>option(p,n));p.value=r.preferred||'';p.disabled=!r.presets.length
+  }
+  function section(){
+    el('job').hidden=tab()!==0;el('stats').hidden=tab()!==1
+    const dev=el('devices');dev.hidden=tab()<2;dev.replaceChildren()
+    if(tab()>=2){
+      dev.append(make('small','Снимок на '+data.at.slice(0,16).replace('T',' · ')))
+      if(tab()===2)dev.append(make('small','Текущие задания Windows, серверов и принтеров. Завершённые задания скрыты.'))
+      if(tab()===3){
+        const c=data.catalogSummary
+        dev.append(make('small',c&&c.at.slice(0,4)!=='0001'?'Каталог на '+c.at.slice(0,16).replace('T',' · ')+' · карточек '+c.count+' · установлено '+c.installed+' · моделей подтверждено '+(c.verified??0)+' · проверить вручную '+c.conflicts:'Для поиска открой в программе «Устройства → Каталог».'))
+      }
+      for(const q of data.devices){
+        const row=make('div');row.className='device'
+        row.append(make('strong',(q.side?q.side+' · ':'')+(q.place??q.name)),make('small',q.status+' · в очереди '+(q.count??'—')+(tab()===3?' · '+q.driver+' '+q.version:'')))
+        if(!q.active)row.style.opacity='.65'
+        dev.append(row)
+      }
+    }
+    el('send').textContent=['Передать на проверку','Получить сводку','Обновить очередь','Проверить устройства'][tab()]
+  }
+  function payload(){
+    if(tab()===1){
+      const from=el('from').value,until=el('until').value
+      if(Boolean(from)!==Boolean(until)||from>until)throw Error('Укажи обе даты по порядку или оставь обе пустыми.')
+      return {read:['stats','history'],dates:from?[from,until]:[]}
+    }
+    if(tab()>1)return {read:tab()===2?['queue','server-queue','device-queue']:['devices','catalog','rolls','supplies','paper']}
+    const job={schema:1,device:route().name,format:fmt().name,preset:el('preset').value,copies:Number(el('copies').value),files:lines('files'),folders:lines('folders')}
+    if(!job.files.length&&!job.folders.length)throw Error('Добавь хотя бы один файл или папку.')
+    if(el('preset').selectedIndex<0)throw Error('Выбранный профиль больше недоступен.')
+    for(const [key,input] of controls)if(input.tagName==='SELECT'&&input.selectedIndex<0)throw Error('Проверь поле «'+key+'».')
+    if(!Number.isInteger(job.copies)||job.copies<1||job.copies>50)throw Error('Допустимо от 1 до 50 экземпляров.')
+    const values=Object.fromEntries([...controls].map(([key,input])=>[key,input.value]))
+    if(fmt().kind==='layout'){
+      for(const k of ['edge','feed','overlap','fitWidth'])if(k in values){
+        if(!/^\d+([.,]\d+)?$/.test(values[k]))throw Error('Проверь размеры в миллиметрах.')
+        values[k]=Number(values[k].replace(',','.'))
+      }
+      values.replenish=values.replenish==='true'
+      if(Object.keys(stock).length){
+        values.rolls=data.rolls.map(roll=>{
+          const edit=stock[roll.device+roll.width]
+          if(!edit)return roll
+          const copy={...roll}
+          if(edit.paper!==undefined){copy.enabled=!!edit.paper;if(copy.enabled)copy.paper=edit.paper}
+          if(edit.m!==undefined&&copy.enabled){
+            if(edit.m&&!/^\d+([.,]\d{1,3})?$/.test(edit.m))throw Error('Укажи остаток в метрах, до трёх знаков после запятой.')
+            copy.leftMm=edit.m?Math.round(Number(edit.m.replace(',','.'))*1000):null
+          }
+          return copy
+        })
+      }
+      job.layout=values
+    }else job.settings=job.preset?Object.fromEntries(Object.entries(values).filter(([key])=>key in selected)):values
+    return job
+  }
+  function save(){
+    dirty=true;el('result').hidden=true;el('feedback').textContent=''
+    const state={version:1,tab:tab(),route:route().name,format:fmt().name,selected,stock,inputs:{}}
+    for(const key of ['copies','preset','files','folders','from','until'])state.inputs[key]=el(key).value
+    const snapshot={modelContent:{section:el('tab').value,device:state.route,format:state.format,copies:state.inputs.copies},privateContent:state}
+    if(new TextEncoder().encode(JSON.stringify(snapshot)).length>15000)snapshot.privateContent=null
+    try{Promise.resolve(window.openai?.setWidgetState?.(snapshot)).catch(()=>{})}catch{}
+  }
+  function restore(snapshot){
+    const s=snapshot?.privateContent
+    if(dirty||s?.version!==1||!routes.some(r=>r.name===s.route)||!data.formats.some(f=>f.name===s.format))return
+    el('route').value=s.route;el('format').value=s.format;profiles()
+    el('tab').selectedIndex=s.tab;selected=s.selected||{};stock=s.stock||{}
+    for(const key of ['copies','preset','files','folders','from','until'])if(typeof s.inputs?.[key]==='string')el(key).value=s.inputs[key]
+    el('foldersBox').open=!!el('folders').value;fields();section()
+  }
+  async function submit(send){
+    try{
+      const json=JSON.stringify(payload(),null,2)
+      if(send&&window.openai?.sendFollowUpMessage){
+        el('send').disabled=true
+        try{
+          await window.openai.sendFollowUpMessage({title:el('send').textContent,prompt:'Audion Print Tools. Только подготовка или чтение. Без отправки на печать и изменения настроек. Проверь запрос по Skill. '+json})
+          el('feedback').textContent='Запрос передан в чат.';return
+        }catch{}finally{el('send').disabled=false}
+      }
+      el('result').hidden=false;el('result').value=json;el('result').select()
+      el('feedback').textContent='Скопируй JSON в чат для проверки.'
+    }catch(e){el('feedback').textContent=e.message}
+  }
+  el('send').onclick=()=>submit(true);el('show').onclick=()=>submit(false)
+  el('route').onchange=()=>{selected={};stock={};profiles();fields();save()}
+  el('format').onchange=()=>{selected={};fields();save()}
+  el('preset').onchange=()=>{
+    if(['Word','Excel','PowerPoint'].includes(fmt().name)){
+      const key={Word:'Страницы',Excel:'Листы книги',PowerPoint:'Слайды'}[fmt().name]
+      selected=selected[key]!=null?{[key]:selected[key]}:{}
+      fields()
+    }
+    save()
+  }
+  el('tab').onchange=()=>{section();save()}
+  root.addEventListener('input',save)
+  profiles();fields();section();restore(window.openai?.widgetState)
+  window.addEventListener('openai:set_globals',e=>restore(e.detail?.globals?.widgetState))
+})()
+</script>

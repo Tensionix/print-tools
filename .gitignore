@@ -1,0 +1,16 @@
+/App/
+/Local/
+/Start.exe
+/input/
+/output/
+/logs/
+/report/
+/runtime/
+/wheelhouse/
+/workspace/
+/work/
+**/bin/
+**/obj/
+*.user
+*.tmp
+*.log

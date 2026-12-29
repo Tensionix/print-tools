@@ -107,33 +107,33 @@ BUNDLED COMPONENTS
    Provider: Avalonia Team
    Legal documents: L-17d462d275b1
 
-15. Hairline Icons
-   Version: 0.1.0
-   License: MIT
-   Source type: embedded-asset
-   Provider: Hairline UI
-   Legal documents: L-bd8bffdd06c7
-
-16. HarfBuzzSharp
+15. HarfBuzzSharp
    Version: 8.3.1.3
    License: MIT
    Source type: dotnet-package
    Provider: Microsoft
    Legal documents: L-4319f2fc2c63
 
-17. HarfBuzzSharp.NativeAssets.Win32
+16. HarfBuzzSharp.NativeAssets.Win32
    Version: 8.3.1.3
    License: MIT
    Source type: dotnet-package
    Provider: Microsoft
    Legal documents: L-4319f2fc2c63, L-eb2375b37d75
 
-18. Inter
+17. Inter
    Version: 3.019
    License: OFL-1.1
    Source type: embedded-asset
    Provider: The Inter Project Authors
    Legal documents: L-5cfd4b1a4302
+
+18. Little CMS (MSYS2 UCRT64 core)
+   Version: 2.20
+   License: MIT
+   Source type: native-library
+   Provider: not recorded
+   Legal documents: L-74fe8934cee0
 
 19. MicroCom.Runtime
    Version: 0.11.6
@@ -51899,6 +51899,36 @@ Captured from: pdfium-bblanchon-win-x64-8218/lcms.txt
 
 ================================================================================
 
+[L-74fe8934cee0] LICENSE
+SHA256: 74fe8934cee0e63e8368d4a6b3a703b603e753a62b75b75273572e98a57ebf75
+Components: Little CMS (MSYS2 UCRT64 core)
+Captured from: little-cms-msys2-ucrt64-core-2.20/LICENSE
+--------------------------------------------------------------------------------
+MIT License
+
+Copyright (c) 2023 Marti Maria Saguer
+
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of this software and associated documentation files (the
+"Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Software, and to
+permit persons to whom the Software is furnished to do so, subject
+to the following conditions:
+
+The above copyright notice and this permission notice shall be
+included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+================================================================================
+
 [L-75815e3bf648] libjpeg_turbo.ijg
 SHA256: 75815e3bf6484201a3c3d17a1bbf10f2e8e3237f84df10a2357ea896db2a81d6
 Components: PDFium (bblanchon win-x64)
@@ -52822,23 +52852,6 @@ BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND
 FITNESS FOR A PARTICULAR PURPOSE.  THE SOFTWARE PROVIDED HEREUNDER IS
 ON AN "AS IS" BASIS, AND THE COPYRIGHT HOLDER HAS NO OBLIGATION TO
 PROVIDE MAINTENANCE, SUPPORT, UPDATES, ENHANCEMENTS, OR MODIFICATIONS.
-
-================================================================================
-
-[L-bd8bffdd06c7] Hairline Icons MIT License
-SHA256: bd8bffdd06c79e85eb3f268c44709f78dad3f4750c4a08257d650fe1262697c5
-Components: Hairline Icons
-Captured from: Hairline Icons 0.1.0 LICENSE
---------------------------------------------------------------------------------
-MIT License
-
-Copyright (c) 2026 Hairline UI
-
-Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ================================================================================
 
