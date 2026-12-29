@@ -8,14 +8,15 @@
   <a href="https://github.com/Tensionix/print-tools/blob/main/LICENSE"><img alt="License" src="https://img.shields.io/github/license/Tensionix/print-tools?style=flat-square&color=5fd08a&cacheSeconds=3600"></a>
 </p>
 
-**Version 1.0.0** · 2026-12-24 · 20.6 MB
+**Version 1.2.0** · 2026-12-29 · 21.1 MB
 
-- [Direct download](https://audion.dev/get/print-tools/1.0.0/Audion_Print_Tools_v1.0.0_Full.zip) — unmetered, no rate limits
+- [Direct download](https://dl.audion.dev/print-tools/1.2.0/Audion_Print_Tools_v1.2.0_Full.zip) — unmetered, no rate limits
 - [Project page](https://audion.dev/downloads/print-tools) — every version and how to install
+- [GitHub release](https://github.com/Tensionix/print-tools/releases/tag/v1.2.0)
 
 <p align="center"><img src="docs/screenshot.png" alt="The program window" width="560"></p>
 
-`SHA-256: eb9c490c3f267b902591827479e6a8121aa350cc1005ac12b756d468e1ed896f`
+`SHA-256: f1734dc761a038ab53faefe152888af562717f2ed93087a4db90391e2f57ebeb`
 
 ---
 
